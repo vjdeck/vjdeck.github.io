@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/nav.css">
   <style>
     :root { --bg:#0b0c0e; --surface:#121418; --border:#20232a; --text:#e6e8ec; --text-dim:#9198a6; --accent:#00c8f0; }
     * { margin:0; padding:0; box-sizing:border-box; }
@@ -15,17 +16,6 @@
     html:lang(ko) body { word-break:keep-all; overflow-wrap:break-word; }
     a { color:inherit; text-decoration:none; }
     .wrap { max-width:680px; margin:0 auto; padding:0 28px; }
-    nav { position:fixed; top:0; width:100%; z-index:100; background:rgba(11,12,14,.84); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); border-bottom:1px solid var(--border); }
-    .nav-inner { max-width:680px; margin:0 auto; padding:0 28px; height:52px; display:flex; align-items:center; justify-content:space-between; gap:16px; }
-    .nav-logo { display:flex; align-items:center; gap:8px; font-weight:700; font-size:15px; letter-spacing:-.01em; flex:none; }
-    .nav-logo img { width:24px; height:24px; border-radius:5px; }
-    .nav-right { display:flex; align-items:center; gap:18px; }
-    .nav-links { display:flex; align-items:center; gap:16px; }
-    .nav-links a { font-size:13px; color:var(--text-dim); transition:color .15s; white-space:nowrap; }
-    .nav-links a:hover, .nav-links a.current { color:var(--text); }
-    .lang-sw { display:flex; gap:2px; background:var(--surface); border:1px solid var(--border); border-radius:6px; padding:2px; flex:none; }
-    .lang-sw button { background:none; border:none; color:var(--text-dim); font-size:11px; font-weight:600; padding:3px 8px; border-radius:4px; cursor:pointer; transition:all .15s; font-family:inherit; }
-    .lang-sw button.active { background:rgba(255,255,255,.09); color:var(--text); }
     .page-header { padding:116px 0 44px; }
     .page-header h1 { font-size:32px; font-weight:700; letter-spacing:-.025em; margin-bottom:8px; }
     .page-header p { font-size:14.5px; color:var(--text-dim); }
@@ -42,30 +32,13 @@
     footer a { color:var(--text-dim); text-decoration:underline; text-decoration-color:rgba(145,152,166,.35); text-underline-offset:2px; }
     footer a:hover { color:var(--text); }
     @media (max-width: 560px) {
-      .wrap, .nav-inner { padding:0 18px; }
-      .nav-links { display:none; }
+      .wrap { padding:0 18px; }
     }
   </style>
 </head>
 <body>
 
-<nav>
-  <div class="nav-inner">
-    <a href="index.html" class="nav-logo"><img src="images/icon.png" alt="">VJDeck</a>
-    <div class="nav-right">
-      <div class="nav-links">
-        <a href="web-browser.html">Web Browser</a>
-        <a href="changelog.html" class="current">Changelog</a>
-        <a href="search.html">FastFind</a>
-      </div>
-      <div class="lang-sw">
-        <button onclick="setLang('ko')" id="btn-ko">KO</button>
-        <button onclick="setLang('ja')" id="btn-ja">JA</button>
-        <button onclick="setLang('en')" id="btn-en">EN</button>
-      </div>
-    </div>
-  </div>
-</nav>
+<script src="assets/nav.js"></script>
 
 <div class="wrap">
   <div class="page-header">
@@ -1045,21 +1018,7 @@ const T = {
   }
 };
 
-function setLang(lang) {
-  document.querySelectorAll('[data-i18n]').forEach(el => {
-    const key = el.getAttribute('data-i18n');
-    if (T[lang] && T[lang][key]) el.innerHTML = T[lang][key];
-  });
-  document.querySelectorAll('.lang-sw button').forEach(b => b.classList.remove('active'));
-  document.getElementById('btn-' + lang).classList.add('active');
-  document.documentElement.lang = lang;
-  localStorage.setItem('vjdeck-lang', lang);
-}
-
-const saved = localStorage.getItem('vjdeck-lang');
-const browserLang = navigator.language.slice(0, 2);
-const initLang = saved || (['ja','en'].includes(browserLang) ? browserLang : 'ko');
-setLang(initLang);
+initLang();
 </script>
 
 </body>
