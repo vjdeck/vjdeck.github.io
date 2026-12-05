@@ -1,1 +1,1 @@
-https://vjdeck.github.io/site/
+https://vjdeck.github.io/
