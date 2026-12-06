@@ -50,6 +50,27 @@
   </div>
 
   <div class="version">
+    <h2>1.9.1</h2>
+    <div class="date">2026-12-06</div>
+    <h3 data-i18n="h_improve" style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:8px;"></h3>
+    <ul>
+      <li data-i18n="v191_i1"></li>
+    </ul>
+    <h3 data-i18n="h_fix" style="font-size:13px;font-weight:600;color:var(--text);margin-top:16px;margin-bottom:8px;"></h3>
+    <ul>
+      <li data-i18n="v191_f1"></li>
+      <li data-i18n="v191_f2"></li>
+      <li data-i18n="v191_f3"></li>
+      <li data-i18n="v191_f4"></li>
+      <li data-i18n="v191_f5"></li>
+    </ul>
+    <h3 data-i18n="h_note" style="font-size:13px;font-weight:600;color:var(--text);margin-top:16px;margin-bottom:8px;"></h3>
+    <ul>
+      <li data-i18n="v191_n1"></li>
+    </ul>
+  </div>
+
+  <div class="version">
     <h2>1.9.0</h2>
     <div class="date">2026-12-05</div>
     <h3 data-i18n="h_new" style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:8px;"></h3>
@@ -600,6 +621,13 @@
 <script>
 const T = {
   ko: {
+    v191_i1: "설정 창을 macOS 기본 스타일로 새로 디자인했습니다.",
+    v191_f1: "블루투스 이어폰을 쓸 때 Auto Sync를 켜면 앱이 멈추거나 덱 소리가 다른 기기로 넘어가던 문제를 수정했습니다.",
+    v191_f2: "Auto Sync가 덱이 재생 중인 블루투스 헤드셋의 마이크를 열어 음질이 떨어지던 문제를 수정했습니다. 이제 System Default에서는 내장 마이크를 사용합니다.",
+    v191_f3: "오디오 장치가 바뀔 때 영상이 잠깐 멈추던 문제를 수정했습니다.",
+    v191_f4: "44.1kHz가 아닌 출력 장치에서 영상과 소리가 어긋날 수 있던 문제를 수정했습니다.",
+    v191_f5: "Web Browser에서 니코니코 생방송이 라이브로 인식되지 않던 문제를 수정했습니다.",
+    v191_n1: "업데이트 후 Auto Sync 마이크 설정이 한 번 System Default로 초기화됩니다.",
     v190_a1: "<strong>Web Browser</strong>: 브라우저 탭에서 재생 중인 영상이나 WebGL 비주얼라이저를 다운로드 없이 덱에 연결합니다. 연결한 영상은 덱의 재생·CUE·루프·속도·핫큐로 조작하고, 덱마다 다른 탭을 연결할 수 있습니다. 오디오를 가져올 수 있는 10분 이하 영상은 덱에 파형도 표시합니다. ⌘B나 덱의 지구본 버튼으로 엽니다. <a href=\"web-browser.html\" style=\"color:var(--accent)\">자세히 보기</a>",
     v190_i1: "온라인 영상 URL 가져오기를 덱의 폴더 버튼 → Open URL…로 옮기고 ⌘L 단축키를 제거했습니다. 다운로드 진행률은 폴더 버튼 아래에 표시합니다.",
     v190_i2: "내장 yt-dlp의 시작 시간을 약 4초에서 0.2초로 줄였습니다.",
@@ -635,6 +663,7 @@ const T = {
     h_bugfix: '버그 수정',
     h_new: '추가',
     h_improve: '개선',
+    h_note: '참고',
     v151_i1: '내장 FFmpeg를 8.1에서 9.0.1로 업데이트하여 미디어 디코딩 안정성과 호환성 개선',
     v150_i1: 'AUTO SYNC 알고리즘을 대대적으로 개편 — 전체 파형 FFT 교차 상관 방식에서 ShazamKit custom catalog 기반 실시간 위치 매칭으로 교체',
     v150_i2: '외부 음원의 실제 재생 속도와 Master Tempo를 추적하고, 구간 점프 시 자동으로 다시 동기화하도록 개선',
@@ -739,6 +768,13 @@ const T = {
     c9: '플레이리스트, M3U 가져오기/내보내기',
   },
   ja: {
+    v191_i1: "設定ウィンドウをmacOS標準のスタイルに作り直しました。",
+    v191_f1: "Bluetoothイヤホン使用中にAuto Syncをオンにすると、アプリが固まったりデッキの音が別の機器に切り替わったりする問題を修正しました。",
+    v191_f2: "Auto Syncがデッキの再生先のBluetoothヘッドセットのマイクを開き、音質が下がる問題を修正しました。System Defaultでは内蔵マイクを使うようになりました。",
+    v191_f3: "オーディオデバイスが切り替わる時に映像が一瞬止まる問題を修正しました。",
+    v191_f4: "44.1kHz以外の出力デバイスで映像と音がずれることがある問題を修正しました。",
+    v191_f5: "Web Browserでニコニコ生放送がライブとして認識されない問題を修正しました。",
+    v191_n1: "アップデート後、Auto Syncのマイク設定が一度System Defaultにリセットされます。",
     v190_a1: "<strong>Web Browser</strong>：ブラウザのタブで再生中の映像やWebGLビジュアライザーを、ダウンロードせずにデッキへ接続します。接続した映像はデッキの再生・CUE・ループ・速度・ホットキューで操作でき、デッキごとに別のタブを接続できます。音声を取得できる10分以下の映像は、デッキに波形も表示します。⌘Bまたはデッキの地球儀ボタンで開きます。<a href=\"web-browser.html\" style=\"color:var(--accent)\">詳しく見る</a>",
     v190_i1: "オンライン映像のURL読み込みをデッキのフォルダボタン → Open URL…に移し、⌘Lショートカットを削除しました。ダウンロードの進行状況はフォルダボタンの下に表示します。",
     v190_i2: "内蔵yt-dlpの起動時間を約4秒から0.2秒に短縮しました。",
@@ -774,6 +810,7 @@ const T = {
     h_bugfix: 'バグ修正',
     h_new: '追加',
     h_improve: '改善',
+    h_note: '注意',
     v151_i1: '内蔵FFmpegを8.1から9.0.1へ更新し、メディアデコードの安定性と互換性を改善',
     v150_i1: 'AUTO SYNCアルゴリズムを全面刷新 — 全波形のFFT相互相関方式から、ShazamKitカスタムカタログによるリアルタイム位置マッチングへ移行',
     v150_i2: '外部音源の実際の再生速度とMaster Tempoを追跡し、セクションジャンプ時に自動で再同期するよう改善',
@@ -878,6 +915,13 @@ const T = {
     c9: 'プレイリスト、M3Uインポート/エクスポート',
   },
   en: {
+    v191_i1: "Redesigned the Settings window in the native macOS style.",
+    v191_f1: "Fixed the app freezing, or deck audio moving to another device, when turning on Auto Sync with Bluetooth earphones.",
+    v191_f2: "Fixed Auto Sync opening the microphone of a Bluetooth headset a deck plays to, which lowered its audio quality. System Default now uses the built-in microphone.",
+    v191_f3: "Fixed video briefly freezing when the audio device changes.",
+    v191_f4: "Fixed video and audio possibly drifting apart on output devices not running at 44.1 kHz.",
+    v191_f5: "Fixed Niconico Live broadcasts not being recognized as live in the Web Browser.",
+    v191_n1: "After updating, the Auto Sync microphone setting resets to System Default once.",
     v190_a1: "<strong>Web Browser</strong>: Connect a video or WebGL visualizer playing in a browser tab to a deck without downloading it. Control connected videos with the deck's play, CUE, loop, speed, and hot cues, and connect a different tab to each deck. Videos up to 10 minutes whose audio can be fetched also show a waveform on the deck. Open it with ⌘B or a deck's globe button. <a href=\"web-browser.html\" style=\"color:var(--accent)\">Learn more</a>",
     v190_i1: "Moved the online video URL importer to the deck's folder button → Open URL… and removed its ⌘L shortcut. Download progress now shows under the folder button.",
     v190_i2: "Cut the bundled yt-dlp's startup time from about 4 seconds to 0.2 seconds.",
@@ -913,6 +957,7 @@ const T = {
     h_bugfix: 'Bug Fixes',
     h_new: 'New',
     h_improve: 'Improved',
+    h_note: 'Note',
     h_fix: 'Fixed',
     v151_i1: 'Updated the bundled FFmpeg from 8.1 to 9.0.1 to improve media decoding stability and compatibility',
     v150_i1: 'Major AUTO SYNC overhaul — replaced full-waveform FFT cross-correlation with real-time position matching powered by a ShazamKit custom catalog',
