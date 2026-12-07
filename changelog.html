@@ -50,6 +50,26 @@
   </div>
 
   <div class="version">
+    <h2>1.9.3</h2>
+    <div class="date">2026-12-07</div>
+    <h3 data-i18n="h_new" style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:8px;"></h3>
+    <ul>
+      <li data-i18n="v193_a1"></li>
+      <li data-i18n="v193_a2"></li>
+    </ul>
+    <h3 data-i18n="h_improve" style="font-size:13px;font-weight:600;color:var(--text);margin-top:16px;margin-bottom:8px;"></h3>
+    <ul>
+      <li data-i18n="v193_i1"></li>
+      <li data-i18n="v193_i2"></li>
+    </ul>
+    <h3 data-i18n="h_fix" style="font-size:13px;font-weight:600;color:var(--text);margin-top:16px;margin-bottom:8px;"></h3>
+    <ul>
+      <li data-i18n="v193_f1"></li>
+      <li data-i18n="v193_f2"></li>
+    </ul>
+  </div>
+
+  <div class="version">
     <h2>1.9.2</h2>
     <div class="date">2026-12-07</div>
     <h3 data-i18n="h_improve" style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:8px;"></h3>
@@ -630,6 +650,12 @@
 <script>
 const T = {
   ko: {
+    v193_a1: "Web Browser 일부 영상에서도 Auto Sync를 사용할 수 있습니다. 파형이 표시되는 10분 이하 영상에서 동작합니다.",
+    v193_a2: "Web Browser 영상의 파형과 CUE·핫큐·마커·재생 범위를 저장해, 같은 영상을 다시 열면 바로 복원합니다. Settings → Browser → Clear Cache…로 함께 삭제할 수 있습니다.",
+    v193_i1: "Web Browser 페이지를 Chromium 샌드박스 안에서 실행해 보안을 강화했습니다.",
+    v193_i2: "Auto Sync 버튼이 꺼져 있을 때 툴팁으로 이유를 표시합니다(오디오 준비 중, 탐색할 수 없는 영상, 오디오 없음).",
+    v193_f1: "빈 덱, Syphon 입력 덱, 오디오 분석이 끝나지 않은 덱에서도 Auto Sync 버튼이 켜져 있던 문제를 수정했습니다. 이제 파일을 불러온 뒤 오디오 분석이 끝나야 켜집니다.",
+    v193_f2: "각종 버그 수정",
     v192_i1: "Web Browser 탭을 Canvas 모드로 덱에 연결한 동안에는 덱 창이나 다른 앱을 클릭해도 Shadertoy 같은 캔버스 페이지가 멈추지 않도록 개선했습니다.",
     v191_i1: "설정 창을 macOS 기본 스타일로 새로 디자인했습니다.",
     v191_f1: "블루투스 이어폰을 쓸 때 Auto Sync를 켜면 앱이 멈추거나 덱 소리가 다른 기기로 넘어가던 문제를 수정했습니다.",
@@ -778,6 +804,12 @@ const T = {
     c9: '플레이리스트, M3U 가져오기/내보내기',
   },
   ja: {
+    v193_a1: "Web Browserの一部の映像でもAuto Syncを使えるようになりました。波形が表示される10分以下の映像で動作します。",
+    v193_a2: "Web Browserの映像の波形とCUE・ホットキュー・マーカー・再生範囲を保存し、同じ映像を再び開くとすぐに復元します。Settings → Browser → Clear Cache…でまとめて削除できます。",
+    v193_i1: "Web BrowserのページをChromiumサンドボックス内で実行し、セキュリティを強化しました。",
+    v193_i2: "Auto Syncボタンがオフのとき、ツールチップで理由を表示します（オーディオ準備中、シークできない映像、オーディオなし）。",
+    v193_f1: "空のデッキ、Syphon入力のデッキ、オーディオ解析が終わっていないデッキでもAuto Syncボタンがオンになっていた問題を修正しました。ファイルを読み込んでオーディオ解析が終わるとオンになります。",
+    v193_f2: "各種バグの修正",
     v192_i1: "Web BrowserのタブをCanvasモードでデッキに接続している間は、デッキのウィンドウや別のアプリをクリックしても、Shadertoyのようなキャンバスページが止まらないよう改善しました。",
     v191_i1: "設定ウィンドウをmacOS標準のスタイルに作り直しました。",
     v191_f1: "Bluetoothイヤホン使用中にAuto Syncをオンにすると、アプリが固まったりデッキの音が別の機器に切り替わったりする問題を修正しました。",
@@ -926,6 +958,12 @@ const T = {
     c9: 'プレイリスト、M3Uインポート/エクスポート',
   },
   en: {
+    v193_a1: "Auto Sync now works on some Web Browser videos: those up to 10 minutes that show a waveform.",
+    v193_a2: "Web Browser videos now keep their waveform and CUE points, hot cues, markers, and playback range, restoring them right away when you open the same video again. Settings → Browser → Clear Cache… deletes them too.",
+    v193_i1: "Web Browser pages now run inside the Chromium sandbox for better security.",
+    v193_i2: "When the Auto Sync button is off, its tooltip now says why (preparing audio, video can't seek, or no audio).",
+    v193_f1: "Fixed the Auto Sync button being on for empty decks, Syphon input decks, and decks whose audio analysis hadn't finished. It now turns on once the loaded file's audio analysis finishes.",
+    v193_f2: "Various bug fixes",
     v192_i1: "While a Web Browser tab is connected to a deck in Canvas mode, canvas pages such as Shadertoy now keep running when you click the deck window or another app.",
     v191_i1: "Redesigned the Settings window in the native macOS style.",
     v191_f1: "Fixed the app freezing, or deck audio moving to another device, when turning on Auto Sync with Bluetooth earphones.",
