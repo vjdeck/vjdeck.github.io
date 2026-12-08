@@ -50,6 +50,22 @@
   </div>
 
   <div class="version">
+    <h2>1.9.4</h2>
+    <div class="date">2026-12-09</div>
+    <h3 data-i18n="h_new" style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:8px;"></h3>
+    <ul>
+      <li data-i18n="v194_a1"></li>
+      <li data-i18n="v194_a2"></li>
+      <li data-i18n="v194_a3"></li>
+    </ul>
+    <h3 data-i18n="h_improve" style="font-size:13px;font-weight:600;color:var(--text);margin-top:16px;margin-bottom:8px;"></h3>
+    <ul>
+      <li data-i18n="v194_i1"></li>
+      <li data-i18n="v194_i2"></li>
+    </ul>
+  </div>
+
+  <div class="version">
     <h2>1.9.3</h2>
     <div class="date">2026-12-07</div>
     <h3 data-i18n="h_new" style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:8px;"></h3>
@@ -650,6 +666,11 @@
 <script>
 const T = {
   ko: {
+    v194_a1: "Web Browser 방문 기록을 추가했습니다. 툴바의 시계 버튼이나 <code>⌘Y</code>로 열고, 날짜별로 보거나 제목·주소로 검색해 다시 열 수 있습니다. 항목별·사이트별 삭제와 지난 1시간·오늘·전체 지우기를 지원합니다.",
+    v194_a2: "Settings → Browser → History에서 방문 기록 저장을 끄거나, 보관 기간을 고르거나(1주 ~ Until Deleted, 기본 3개월), 기록 전체를 지울 수 있습니다.",
+    v194_a3: "Settings → Playback → Rate Fader → Range에서 덱 속도 페이더 범위를 설정할 수 있습니다(±6% ~ ±100%, 기본 ±10%). ±100%에서는 0.5× ~ 2×까지 조절합니다.",
+    v194_i1: "덱 툴바의 메뉴 버튼과 설정 버튼을 <code>⋯</code> 메뉴 하나로 통합했습니다.",
+    v194_i2: "Playlist 창에 macOS 기본 신호등(닫기·최소화·확대)을 사용합니다.",
     v193_a1: "Web Browser 일부 영상에서도 Auto Sync를 사용할 수 있습니다. 파형이 표시되는 10분 이하 영상에서 동작합니다.",
     v193_a2: "Web Browser 영상의 파형과 CUE·핫큐·마커·재생 범위를 저장해, 같은 영상을 다시 열면 바로 복원합니다. Settings → Browser → Clear Cache…로 함께 삭제할 수 있습니다.",
     v193_i1: "Web Browser 페이지를 Chromium 샌드박스 안에서 실행해 보안을 강화했습니다.",
@@ -804,6 +825,11 @@ const T = {
     c9: '플레이리스트, M3U 가져오기/내보내기',
   },
   ja: {
+    v194_a1: "Web Browserに閲覧履歴を追加しました。ツールバーの時計ボタンや<code>⌘Y</code>で開き、日付ごとに見たり、タイトル・アドレスで検索して再び開いたりできます。項目ごと・サイトごとの削除と、過去1時間・今日・すべての消去に対応しています。",
+    v194_a2: "Settings → Browser → Historyで、閲覧履歴の保存をオフにしたり、保存期間を選んだり（1週間〜Until Deleted、既定は3か月）、履歴をすべて消去したりできます。",
+    v194_a3: "Settings → Playback → Rate Fader → Rangeで、デッキの速度フェーダーの範囲を設定できます（±6%〜±100%、既定は±10%）。±100%では0.5×〜2×まで調整できます。",
+    v194_i1: "デッキのツールバーのメニューボタンと設定ボタンを<code>⋯</code>メニューひとつに統合しました。",
+    v194_i2: "PlaylistウィンドウでmacOS標準の信号機ボタン（閉じる・しまう・拡大）を使うようにしました。",
     v193_a1: "Web Browserの一部の映像でもAuto Syncを使えるようになりました。波形が表示される10分以下の映像で動作します。",
     v193_a2: "Web Browserの映像の波形とCUE・ホットキュー・マーカー・再生範囲を保存し、同じ映像を再び開くとすぐに復元します。Settings → Browser → Clear Cache…でまとめて削除できます。",
     v193_i1: "Web BrowserのページをChromiumサンドボックス内で実行し、セキュリティを強化しました。",
@@ -958,6 +984,11 @@ const T = {
     c9: 'プレイリスト、M3Uインポート/エクスポート',
   },
   en: {
+    v194_a1: "Added browsing history to the Web Browser. Open it with the clock button in the toolbar or <code>⌘Y</code> to browse by date, search by title or address, and reopen pages. You can delete single entries or a whole site, and clear the last hour, today, or everything.",
+    v194_a2: "Settings → Browser → History lets you turn off saving browsing history, choose how long it is kept (One Week to Until Deleted, three months by default), and clear all of it.",
+    v194_a3: "Settings → Playback → Rate Fader → Range sets how far the deck rate fader reaches (±6% to ±100%, ±10% by default). At ±100% it goes from 0.5× to 2×.",
+    v194_i1: "Merged the deck toolbar's menu and settings buttons into a single <code>⋯</code> menu.",
+    v194_i2: "The Playlist window now uses the standard macOS traffic-light buttons (close, minimize, zoom).",
     v193_a1: "Auto Sync now works on some Web Browser videos: those up to 10 minutes that show a waveform.",
     v193_a2: "Web Browser videos now keep their waveform and CUE points, hot cues, markers, and playback range, restoring them right away when you open the same video again. Settings → Browser → Clear Cache… deletes them too.",
     v193_i1: "Web Browser pages now run inside the Chromium sandbox for better security.",
