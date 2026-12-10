@@ -405,7 +405,7 @@
     <h2 data-i18n="stack_h"></h2>
     <p class="lead" data-i18n="stack_p"></p>
     <div class="stack-row">
-      <div class="stack-chip"><span class="dim">UI</span> SwiftUI</div>
+      <div class="stack-chip"><span class="dim">UI</span> AppKit + SwiftUI</div>
       <div class="stack-chip"><span class="dim">GPU</span> Metal</div>
       <div class="stack-chip"><span class="dim">Video</span> FFmpeg + VideoToolbox</div>
       <div class="stack-chip"><span class="dim">Audio</span> AVAudioEngine + Signalsmith Stretch</div>
@@ -470,7 +470,7 @@ const T = {
     sy_p: '덱의 Sync 버튼을 누르면 마이크로 수음한 라이브 음악과 영상의 오디오를 ShazamKit으로 대조해 재생 위치와 속도를 맞춥니다. DJ가 곡 구간을 건너뛰거나 템포를 바꿔도 추적하며, 지연이 느껴질 때는 Latency 오프셋을 조절할 수 있습니다.',
     mi_p: '매핑 모드를 켜고 화면의 버튼이나 페이더를 선택한 뒤 하드웨어 컨트롤러를 조작하면 바로 할당됩니다. TouchOSC 같은 OSC 앱과 키보드도 같은 방식으로 매핑할 수 있으며, 각 덱과 플레이리스트, Master Output, Web Browser까지 지원합니다.',
     stack_h: '구현 기술',
-    stack_p: 'macOS 네이티브 환경에 맞춰 SwiftUI와 Metal 기반으로 구현했습니다.',
+    stack_p: 'macOS 네이티브 환경에 맞춰 AppKit·SwiftUI와 Metal 기반으로 구현했습니다.',
   },
   ja: {
     hero_h1: 'ライブ現場のための<br>macOSビデオデッキ',
@@ -515,7 +515,7 @@ const T = {
     sy_p: 'デッキのSyncボタンを押すと、マイクで拾ったライブ音楽と映像の音声をShazamKitで照合し、再生位置と速度を合わせます。DJがセクションを飛ばしたりテンポを変えたりしても追従し、ずれがある場合はLatencyオフセットで補正できます。',
     mi_p: 'マッピングモードをオンにして画面上のボタンやフェーダーを選び、コントローラーを操作するだけで割り当てられます。TouchOSCなどのOSCアプリやキーボードも同じ手順で設定でき、各デッキ、プレイリスト、Master Output、Web Browserに対応します。',
     stack_h: '技術構成',
-    stack_p: 'macOSネイティブ向けにSwiftUIとMetalをベースに構築しています。',
+    stack_p: 'macOSネイティブ向けにAppKit・SwiftUIとMetalをベースに構築しています。',
   },
   en: {
     hero_h1: 'Live video deck<br>for macOS',
@@ -560,7 +560,7 @@ const T = {
     sy_p: 'Press Sync to match microphone audio against the video\'s audio track using ShazamKit, aligning both position and playback rate. It tracks tempo changes and section jumps automatically, with an adjustable latency offset.',
     mi_p: 'Enable mapping mode, click any control on screen, and move a knob or press a pad to bind it. OSC apps like TouchOSC and keyboard shortcuts follow the same workflow across decks, playlists, Master Output, and the Web Browser.',
     stack_h: 'Built with',
-    stack_p: 'Built natively for macOS with SwiftUI and Metal.',
+    stack_p: 'Built natively for macOS with AppKit, SwiftUI and Metal.',
   }
 };
 
