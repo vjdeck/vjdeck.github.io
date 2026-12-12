@@ -50,6 +50,39 @@
   </div>
 
   <div class="version">
+    <h2>1.10.0</h2>
+    <div class="date">2026-12-13</div>
+    <h3 data-i18n="h_new" style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:8px;"></h3>
+    <ul>
+      <li data-i18n="v1100_a1"></li>
+      <li data-i18n="v1100_a2"></li>
+      <li data-i18n="v1100_a3"></li>
+      <li data-i18n="v1100_a4"></li>
+    </ul>
+    <h3 data-i18n="h_improve" style="font-size:13px;font-weight:600;color:var(--text);margin-top:16px;margin-bottom:8px;"></h3>
+    <ul>
+      <li data-i18n="v1100_i1"></li>
+      <li data-i18n="v1100_i2"></li>
+      <li data-i18n="v1100_i3"></li>
+      <li data-i18n="v1100_i4"></li>
+      <li data-i18n="v1100_i5"></li>
+      <li data-i18n="v1100_i6"></li>
+      <li data-i18n="v1100_i7"></li>
+      <li data-i18n="v1100_i8"></li>
+    </ul>
+    <h3 data-i18n="h_fix" style="font-size:13px;font-weight:600;color:var(--text);margin-top:16px;margin-bottom:8px;"></h3>
+    <ul>
+      <li data-i18n="v1100_f1"></li>
+      <li data-i18n="v1100_f2"></li>
+      <li data-i18n="v1100_f3"></li>
+      <li data-i18n="v1100_f4"></li>
+      <li data-i18n="v1100_f5"></li>
+      <li data-i18n="v1100_f6"></li>
+      <li data-i18n="v1100_f7"></li>
+    </ul>
+  </div>
+
+  <div class="version">
     <h2>1.9.5</h2>
     <div class="date">2026-12-10</div>
     <h3 data-i18n="h_new" style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:8px;"></h3>
@@ -690,6 +723,25 @@
 <script>
 const T = {
   ko: {
+    v1100_a1: "덱 오디오를 스테레오로 재생합니다.",
+    v1100_a2: "덱 파형에 RMS를 겹쳐 그리고, 확대해도 블록이 보이지 않는 여러 해상도 파형을 사용합니다.",
+    v1100_a3: "Settings → Playback → Waveform → Colors에서 파형 색 방식을 고를 수 있습니다(3Band, Energy, Classic). 기본값은 3Band(저음 파랑, 중음 앰버, 고음 흰색)입니다.",
+    v1100_a4: "Settings → Playback → Waveform → Playhead에서 파형 플레이헤드 위치를 고를 수 있습니다(Left, Center). 기본값은 CDJ처럼 왼쪽에 두는 Left입니다.",
+    v1100_i1: "덱 파형이 부드럽게 스크롤되고, 템포에 맞춰 늘어나며, 속도를 바꿔도 튀지 않습니다.",
+    v1100_i2: "파형 줌을 초 단위(2–30초)로 표시합니다.",
+    v1100_i3: "웹 덱 파형도 부드럽게 움직입니다.",
+    v1100_i4: "Master Tempo를 끈 재생과 역재생의 음질을 개선했습니다.",
+    v1100_i5: "영상과 덱 프리뷰, 덱별 Syphon 출력이 더 고르게 움직입니다.",
+    v1100_i6: "브라우저를 처음 열 때처럼 앱이 잠깐 바쁠 때도 영상, 덱 프리뷰, Syphon 출력, 파형이 멈추지 않습니다.",
+    v1100_i7: "Syphon 수신자가 없을 때 GPU 사용량을 줄였습니다.",
+    v1100_i8: "덱 파형의 줌 −/+ 버튼을 툴바 버튼 모양으로 통일했습니다.",
+    v1100_f1: "탐색·큐·재생/정지·스크래치·볼륨 조작 때 나던 클릭 소리를 없앴습니다.",
+    v1100_f2: "루프 끝마다 생기던 무음을 없앴습니다.",
+    v1100_f3: "재생이 끝나기 직전에 루프를 켜면 영상이 멈추던 문제를 수정했습니다.",
+    v1100_f4: "Master Tempo를 켜면 재생·탐색 직후 소리가 조금 앞에서 시작하던 문제를 수정했습니다.",
+    v1100_f5: "가변 속도와 1x 사이를 오갈 때 소리가 튀던 문제를 수정했습니다.",
+    v1100_f6: "웹 재생 바의 큐와 ± 탐색이 정확한 위치로 가도록 수정했습니다.",
+    v1100_f7: "웹 탭에서 탐색한 위치를 대기 중인 스크래치 탐색이 덮어쓰던 문제를 수정했습니다.",
     v195_a1: "FastFind에서 Space로 Quick Look을 연 상태로 ↑/↓를 누르면 이전·다음 결과로 넘어갑니다(Finder와 같음).",
     v195_i1: "전반적인 최적화로 CPU 사용량을 줄였습니다.",
     v195_i2: "매핑할 수 없는 버튼을 테두리 없는 모양으로 통일했습니다.",
@@ -859,6 +911,25 @@ const T = {
     c9: '플레이리스트, M3U 가져오기/내보내기',
   },
   ja: {
+    v1100_a1: "デッキのオーディオをステレオで再生します。",
+    v1100_a2: "デッキの波形にRMSを重ねて描画し、拡大してもブロックが見えない多解像度の波形を使います。",
+    v1100_a3: "Settings → Playback → Waveform → Colorsで波形の配色を選べます（3Band、Energy、Classic）。既定は3Band（低音は青、中音はアンバー、高音は白）です。",
+    v1100_a4: "Settings → Playback → Waveform → Playheadで波形のプレイヘッド位置を選べます（Left、Center）。既定はCDJのように左に置くLeftです。",
+    v1100_i1: "デッキの波形が滑らかにスクロールし、テンポに合わせて伸縮し、速度を変えても跳びません。",
+    v1100_i2: "波形のズームを秒単位（2–30秒）で表示します。",
+    v1100_i3: "Webデッキの波形も滑らかに動きます。",
+    v1100_i4: "Master Tempoをオフにした再生と逆再生の音質を改善しました。",
+    v1100_i5: "映像とデッキプレビュー、デッキごとのSyphon出力がより均一に動きます。",
+    v1100_i6: "ブラウザを初めて開くときなど、アプリが一時的に忙しいときも映像、デッキプレビュー、Syphon出力、波形が止まりません。",
+    v1100_i7: "Syphonの受信側がいないときのGPU使用量を減らしました。",
+    v1100_i8: "デッキ波形のズーム −/+ ボタンをツールバーボタンのデザインに統一しました。",
+    v1100_f1: "シーク・キュー・再生/停止・スクラッチ・音量操作のときに出ていたクリック音をなくしました。",
+    v1100_f2: "ループの終わりごとに生じていた無音をなくしました。",
+    v1100_f3: "再生が終わる直前にループをオンにすると映像が止まる問題を修正しました。",
+    v1100_f4: "Master Tempoをオンにすると、再生・シーク直後の音が少し手前から始まる問題を修正しました。",
+    v1100_f5: "可変速度と1xを切り替えるときに音が跳ぶ問題を修正しました。",
+    v1100_f6: "Web再生バーのキューと±シークが正確な位置に移動するよう修正しました。",
+    v1100_f7: "Webタブでシークした位置を、待機中のスクラッチシークが上書きする問題を修正しました。",
     v195_a1: "FastFindでSpaceキーでQuick Lookを開いたまま↑/↓を押すと、前・次の結果に移動します（Finderと同じ）。",
     v195_i1: "全体的な最適化でCPU使用量を減らしました。",
     v195_i2: "マッピングできないボタンを枠のないデザインに統一しました。",
@@ -1028,6 +1099,25 @@ const T = {
     c9: 'プレイリスト、M3Uインポート/エクスポート',
   },
   en: {
+    v1100_a1: "Deck audio now plays in stereo.",
+    v1100_a2: "Deck waveforms overlay RMS and use multi-resolution data, so they stay free of blocks when zoomed in.",
+    v1100_a3: "Choose the waveform colors in Settings → Playback → Waveform → Colors (3Band, Energy, Classic). The default is 3Band (lows blue, mids amber, highs white).",
+    v1100_a4: "Choose the waveform playhead position in Settings → Playback → Waveform → Playhead (Left, Center). The default is Left, like a CDJ.",
+    v1100_i1: "Deck waveforms scroll smoothly, stretch with the tempo, and no longer jump when the speed changes.",
+    v1100_i2: "Waveform zoom is shown in seconds (2–30 s).",
+    v1100_i3: "Web deck waveforms move smoothly too.",
+    v1100_i4: "Improved sound quality for playback with Master Tempo off and for reverse playback.",
+    v1100_i5: "Video, deck previews, and per-deck Syphon output move more evenly.",
+    v1100_i6: "Video, deck previews, Syphon output, and waveforms no longer stall while the app is briefly busy, such as when the browser first opens.",
+    v1100_i7: "Lower GPU usage when no Syphon client is connected.",
+    v1100_i8: "The deck waveform zoom −/+ buttons now use the toolbar button look.",
+    v1100_f1: "Removed clicks when seeking, cueing, playing/pausing, scratching, or changing volume.",
+    v1100_f2: "Removed the silence at the end of each loop.",
+    v1100_f3: "Fixed video freezing when a loop was turned on just before playback ended.",
+    v1100_f4: "Fixed sound starting slightly early right after playing or seeking with Master Tempo on.",
+    v1100_f5: "Fixed sound jumping when switching between variable speed and 1x.",
+    v1100_f6: "Fixed cue and ± seek on the web playback bar landing at the wrong position.",
+    v1100_f7: "Fixed a pending scratch seek overwriting a position sought in a web tab.",
     v195_a1: "In FastFind, pressing ↑/↓ while Quick Look is open (opened with Space) moves to the previous or next result, as in Finder.",
     v195_i1: "General optimizations reduce CPU usage.",
     v195_i2: "Buttons that can't be mapped now share a borderless look.",
