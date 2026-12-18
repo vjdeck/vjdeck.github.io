@@ -50,6 +50,31 @@
   </div>
 
   <div class="version">
+    <h2>1.10.1</h2>
+    <div class="date">2026-12-19</div>
+    <h3 data-i18n="h_improve" style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:8px;"></h3>
+    <ul>
+      <li data-i18n="v1101_i1"></li>
+      <li data-i18n="v1101_i2"></li>
+      <li data-i18n="v1101_i3"></li>
+      <li data-i18n="v1101_i4"></li>
+      <li data-i18n="v1101_i5"></li>
+      <li data-i18n="v1101_i6"></li>
+      <li data-i18n="v1101_i7"></li>
+      <li data-i18n="v1101_i8"></li>
+    </ul>
+    <h3 data-i18n="h_fix" style="font-size:13px;font-weight:600;color:var(--text);margin-top:16px;margin-bottom:8px;"></h3>
+    <ul>
+      <li data-i18n="v1101_f1"></li>
+      <li data-i18n="v1101_f2"></li>
+      <li data-i18n="v1101_f3"></li>
+      <li data-i18n="v1101_f4"></li>
+      <li data-i18n="v1101_f5"></li>
+      <li data-i18n="v1101_f6"></li>
+    </ul>
+  </div>
+
+  <div class="version">
     <h2>1.10.0</h2>
     <div class="date">2026-12-13</div>
     <h3 data-i18n="h_new" style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:8px;"></h3>
@@ -723,6 +748,20 @@
 <script>
 const T = {
   ko: {
+    v1101_i1: "창 헤더를 끌면 앱의 다른 창과 화면 가장자리에 붙습니다.",
+    v1101_i2: "Master Output 상단바를 타이틀바 한 줄로 합치고, Master Output·Playlist 헤더 모양을 통일했습니다.",
+    v1101_i3: "모든 창에서 초록(확대) 버튼을 숨겼습니다. 덱 닫기 버튼을 시스템 빨간 버튼으로 바꿨습니다.",
+    v1101_i4: "잠금 버튼 등 매핑할 수 없는 버튼의 테두리를 없앴습니다. 스틸 이미지일 때 보이는 리셋 버튼(↺)은 Stop으로 매핑할 수 있습니다.",
+    v1101_i5: "앱을 켜면 모든 창이 한 번에 저장된 자리에 열립니다.",
+    v1101_i6: "크래시나 강제 종료 뒤에도 열려 있던 창과 위치가 돌아옵니다.",
+    v1101_i7: "Master 미리보기와 풀스크린 출력을 함께 띄울 때 GPU 사용량을 줄였습니다.",
+    v1101_i8: "다음 업데이트부터는 바뀐 부분만 받아서 자동 업데이트 다운로드 크기가 줄어듭니다.",
+    v1101_f1: "Master 풀스크린 출력을 다른 모니터에 띄우면 조금 늦게 보이던 문제를 수정했습니다. 30·50·24 Hz처럼 주사율이 낮은 모니터에서 1–2프레임 늦던 문제도 함께 수정했습니다.",
+    v1101_f2: "덱 창 미리보기와 덱 Syphon 출력이 한 프레임 늦게 그려지던 문제를 수정했습니다.",
+    v1101_f3: "오디오가 없는 클립이 한 프레임 늦게 보이고, 30 fps 클립이 고르지 않게 움직이던 문제를 수정했습니다.",
+    v1101_f4: "재생 구간이 없을 때 Auto Sync가 영상 끝을 넘는 위치로 시크해 처음으로 돌아가던 문제를 수정했습니다.",
+    v1101_f5: "Master 불투명도를 낮추면 크로스페이더가 끝에 있어도 Prism·Glitch·Shatter 전환 일부가 비쳐 보이던 문제를 수정했습니다.",
+    v1101_f6: "Playlist 사이드바에서 드래그를 끝내면 앱이 종료되던 문제를 수정했습니다.",
     v1100_a1: "덱 오디오를 스테레오로 재생합니다.",
     v1100_a2: "덱 파형에 RMS를 겹쳐 그리고, 확대해도 블록이 보이지 않는 여러 해상도 파형을 사용합니다.",
     v1100_a3: "Settings → Playback → Waveform → Colors에서 파형 색 방식을 고를 수 있습니다(3Band, Energy, Classic). 기본값은 3Band(저음 파랑, 중음 앰버, 고음 흰색)입니다.",
@@ -911,6 +950,20 @@ const T = {
     c9: '플레이리스트, M3U 가져오기/내보내기',
   },
   ja: {
+    v1101_i1: "ウィンドウのヘッダーをドラッグすると、アプリの他のウィンドウや画面の端に吸着します。",
+    v1101_i2: "Master Outputの上部バーをタイトルバー1行にまとめ、Master Output・Playlistのヘッダーのデザインを統一しました。",
+    v1101_i3: "すべてのウィンドウで緑（拡大）ボタンを非表示にしました。デッキの閉じるボタンをシステムの赤いボタンに変更しました。",
+    v1101_i4: "ロックボタンなどマッピングできないボタンの枠をなくしました。静止画のときに表示されるリセットボタン（↺）はStopにマッピングできます。",
+    v1101_i5: "アプリを起動すると、すべてのウィンドウが一度に保存された位置に開きます。",
+    v1101_i6: "クラッシュや強制終了の後も、開いていたウィンドウと位置が戻ります。",
+    v1101_i7: "Masterプレビューとフルスクリーン出力を同時に表示するときのGPU使用量を減らしました。",
+    v1101_i8: "次回のアップデートからは変更された部分だけをダウンロードするため、自動アップデートのダウンロードサイズが小さくなります。",
+    v1101_f1: "Masterのフルスクリーン出力を別のモニターに表示すると少し遅れて見える問題を修正しました。30・50・24 Hzなどリフレッシュレートの低いモニターで1–2フレーム遅れる問題もあわせて修正しました。",
+    v1101_f2: "デッキウィンドウのプレビューとデッキのSyphon出力が1フレーム遅れて描画される問題を修正しました。",
+    v1101_f3: "オーディオのないクリップが1フレーム遅れて表示され、30 fpsのクリップが不均一に動く問題を修正しました。",
+    v1101_f4: "再生範囲がないとき、Auto Syncが映像の終わりを超える位置にシークして先頭に戻る問題を修正しました。",
+    v1101_f5: "Masterの不透明度を下げると、クロスフェーダーが端にあってもPrism・Glitch・Shatterトランジションの一部が透けて見える問題を修正しました。",
+    v1101_f6: "Playlistサイドバーでドラッグを終えるとアプリが終了する問題を修正しました。",
     v1100_a1: "デッキのオーディオをステレオで再生します。",
     v1100_a2: "デッキの波形にRMSを重ねて描画し、拡大してもブロックが見えない多解像度の波形を使います。",
     v1100_a3: "Settings → Playback → Waveform → Colorsで波形の配色を選べます（3Band、Energy、Classic）。既定は3Band（低音は青、中音はアンバー、高音は白）です。",
@@ -1099,6 +1152,20 @@ const T = {
     c9: 'プレイリスト、M3Uインポート/エクスポート',
   },
   en: {
+    v1101_i1: "Dragging a window header snaps it to the app's other windows and to the screen edges.",
+    v1101_i2: "The Master Output top bar is merged into a single title bar row, and the Master Output and Playlist headers share one look.",
+    v1101_i3: "The green (zoom) button is hidden in every window. The deck close button is now the system red button.",
+    v1101_i4: "Buttons that can't be mapped, such as the lock button, no longer have a border. The reset button (↺) shown for still images can be mapped to Stop.",
+    v1101_i5: "On launch, all windows open at their saved positions at once.",
+    v1101_i6: "Open windows and their positions come back even after a crash or force quit.",
+    v1101_i7: "Lower GPU usage when the Master preview and fullscreen output are shown together.",
+    v1101_i8: "From the next update on, automatic updates download only the parts that changed, so downloads are smaller.",
+    v1101_f1: "Fixed the Master fullscreen output appearing slightly late on another monitor. Also fixed it running 1–2 frames late on monitors with a lower refresh rate, such as 30, 50, or 24 Hz.",
+    v1101_f2: "Fixed the deck window preview and deck Syphon output being drawn one frame late.",
+    v1101_f3: "Fixed clips without audio appearing one frame late and 30 fps clips moving unevenly.",
+    v1101_f4: "Fixed Auto Sync seeking past the end of the video and jumping back to the start when there was no play range.",
+    v1101_f5: "Fixed parts of the Prism, Glitch, and Shatter transitions showing through at lowered Master opacity even with the crossfader at the end.",
+    v1101_f6: "Fixed the app quitting when a drag ended in the Playlist sidebar.",
     v1100_a1: "Deck audio now plays in stereo.",
     v1100_a2: "Deck waveforms overlay RMS and use multi-resolution data, so they stay free of blocks when zoomed in.",
     v1100_a3: "Choose the waveform colors in Settings → Playback → Waveform → Colors (3Band, Energy, Classic). The default is 3Band (lows blue, mids amber, highs white).",
