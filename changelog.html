@@ -22,6 +22,9 @@
     .dl-btn { display:inline-flex; align-items:center; padding:10px 24px; background:var(--accent); color:#041014; font-size:13.5px; font-weight:700; border-radius:8px; transition:filter .15s; }
     .dl-btn:hover { filter:brightness(1.1); }
     .page-download { margin-top:24px; }
+    .page-header p.dl-alt { margin-top:12px; font-size:13px; }
+    .inline-link { color:var(--accent); }
+    .inline-link:hover { text-decoration:underline; }
     .version { border-top:1px solid var(--border); padding:32px 0; }
     .version h2 { font-size:18px; font-weight:700; letter-spacing:-.01em; margin-bottom:4px; }
     .version .date { font-size:12px; color:var(--text-dim); margin-bottom:16px; }
@@ -46,6 +49,7 @@
     <p data-i18n="cl_sub"></p>
     <div class="page-download">
       <a href="https://github.com/vjdeck/app/releases/latest/download/VJDeck.dmg" class="dl-btn" id="download" data-i18n="download_latest">최신 버전 다운로드</a>
+      <p class="dl-alt" data-i18n="download_intel"></p>
     </div>
   </div>
 
@@ -765,7 +769,7 @@
   </div>
 </div>
 
-<footer><div class="wrap">VJDeck &mdash; Open Source (<a href="https://github.com/vjdeck/app/blob/main/LICENSE" target="_blank">LGPL-2.1</a>) &middot; Apple Silicon &middot; macOS 15.4+ &middot; Made by <a href="https://github.com/ImBada" target="_blank">bada</a></div></footer>
+<footer><div class="wrap">VJDeck &mdash; Open Source (<a href="https://github.com/vjdeck/app/blob/main/LICENSE" target="_blank">LGPL-2.1</a>) &middot; Apple Silicon &middot; Intel &middot; macOS 15.4+ &middot; Made by <a href="https://github.com/ImBada" target="_blank">bada</a></div></footer>
 
 <script>
 const T = {
@@ -859,6 +863,7 @@ const T = {
     v153_f1: "성능 개선",
     v153_f2: "마이너 버그 수정",
     download_latest: '최신 버전 다운로드',
+    download_intel: '인텔 Mac은 <a href="https://github.com/vjdeck/app/releases/latest/download/VJDeck-Intel.dmg" class="inline-link">인텔용 DMG</a>를 받으세요. 인텔 앱에서는 Web Browser를 쓸 수 없습니다.',
     v152_a1: "<strong>빌트인 SearchEverything 파일 검색</strong>: 인덱싱 기반 검색 엔진. 지정한 폴더에서 파일명과 상위 폴더명으로 검색하고, 검색 결과를 덱이나 플레이리스트에 추가할 수 있습니다. 검색 조건 저장, 최근 검색, Quick Look도 지원합니다.",
     v152_a2: "<strong>ALL 플레이리스트</strong>: 전체 플레이리스트와 재생 기록의 미디어를 중복 없이 모아 보여줍니다.",
     v152_a3: "각 플레이리스트 내 항목 검색 기능을 추가했습니다.",
@@ -1069,6 +1074,7 @@ const T = {
     v153_f1: "パフォーマンスの改善",
     v153_f2: "軽微なバグの修正",
     download_latest: '最新版をダウンロード',
+    download_intel: 'Intel Macは<a href="https://github.com/vjdeck/app/releases/latest/download/VJDeck-Intel.dmg" class="inline-link">Intel版DMG</a>をダウンロードしてください。Intel版ではWeb Browserは使用できません。',
     v152_a1: "<strong>内蔵SearchEverythingファイル検索</strong>：インデックスベースの検索エンジン。指定したフォルダ内をファイル名や上位フォルダ名で検索し、検索結果をデッキやプレイリストに追加できます。検索条件の保存、最近の検索、Quick Lookにも対応しています。",
     v152_a2: "<strong>ALLプレイリスト</strong>：すべてのプレイリストと再生履歴に含まれるメディアを、重複なくまとめて表示します。",
     v152_a3: "各プレイリスト内の項目を検索できるようになりました。",
@@ -1279,6 +1285,7 @@ const T = {
     v153_f1: "Performance improvements",
     v153_f2: "Minor bug fixes",
     download_latest: 'Download Latest Version',
+    download_intel: 'On an Intel Mac, get the <a href="https://github.com/vjdeck/app/releases/latest/download/VJDeck-Intel.dmg" class="inline-link">Intel DMG</a>. The Web Browser is not available in the Intel app.',
     v152_a1: "<strong>Built-in SearchEverything file search</strong>: An index-based search engine. Search a chosen folder by filename and parent folder names, then add results to a deck or playlist. Includes saved searches, recent searches, and Quick Look.",
     v152_a2: "<strong>ALL playlist</strong>: View media from all playlists and playback history in one place, without duplicates.",
     v152_a3: "Added item search within each playlist.",
