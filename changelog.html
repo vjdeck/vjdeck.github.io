@@ -54,6 +54,26 @@
   </div>
 
   <div class="version">
+    <h2>1.10.3</h2>
+    <div class="date">2026-12-22</div>
+    <h3 data-i18n="h_new" style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:8px;"></h3>
+    <ul>
+      <li data-i18n="v1103_n1"></li>
+      <li data-i18n="v1103_n2"></li>
+    </ul>
+    <h3 data-i18n="h_improve" style="font-size:13px;font-weight:600;color:var(--text);margin-top:16px;margin-bottom:8px;"></h3>
+    <ul>
+      <li data-i18n="v1103_i1"></li>
+      <li data-i18n="v1103_i2"></li>
+    </ul>
+    <h3 data-i18n="h_fix" style="font-size:13px;font-weight:600;color:var(--text);margin-top:16px;margin-bottom:8px;"></h3>
+    <ul>
+      <li data-i18n="v1103_f1"></li>
+      <li data-i18n="v1103_f2"></li>
+    </ul>
+  </div>
+
+  <div class="version">
     <h2>1.10.2</h2>
     <div class="date">2026-12-21</div>
     <h3 data-i18n="h_new" style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:8px;"></h3>
@@ -774,6 +794,12 @@
 <script>
 const T = {
   ko: {
+    v1103_n1: "덱 BPM에 마우스를 올리면 나오는 /2·×2 버튼으로, 분석된 템포를 반이나 두 배로 고칠 수 있습니다.",
+    v1103_n2: "Settings → Output → Display Timing → Offset에서 화면 타이밍을 미세 보정할 수 있습니다(−100 ~ +100 ms, 기본 0).",
+    v1103_i1: "각종 출력을 화면에 실제로 보이는 시각에 더욱 정확하게 맞췄습니다.",
+    v1103_i2: "웹 탭 영상 재생 중 CPU 사용량을 줄였습니다.",
+    v1103_f1: "덱 속도 페이더의 퍼센트가 두 자리(+10.0% 등)가 되면 페이더 레이아웃이 조금 움직이던 문제를 수정했습니다.",
+    v1103_f2: "웹 탭이 루프 끝에서 처음으로 돌아갈 때 파형이 잠깐 멈추던 문제를 수정했습니다.",
     v1102_n1: "인텔 Mac용 앱(VJDeck-Intel.dmg)을 추가했습니다. 인텔 앱에서는 Web Browser를 쓸 수 없습니다.",
     v1102_n2: "메뉴 막대의 Layout 메뉴에서 창 배치와 모든 MIDI·OSC·키보드 매핑을 이름 붙여 저장하고 불러올 수 있습니다. 불러오면 열려 있던 덱은 닫히고, 저장할 때의 번호 그대로 빈 덱이 열립니다.",
     v1102_n3: "macOS 27 이상에서 덱 곡의 비트를 분석해 파형에 박·마디 선을 그리고, RATE 페이더 위에 현재 속도를 반영한 BPM을 표시합니다. 파형이 보이는 Web Browser 영상도 지원합니다.",
@@ -985,6 +1011,12 @@ const T = {
     c9: '플레이리스트, M3U 가져오기/내보내기',
   },
   ja: {
+    v1103_n1: "デッキのBPMにマウスを重ねると表示される/2・×2ボタンで、解析されたテンポを半分または2倍に直せます。",
+    v1103_n2: "Settings → Output → Display Timing → Offsetで画面のタイミングを微調整できます（−100〜+100 ms、既定値0）。",
+    v1103_i1: "各種出力を、画面に実際に表示される時刻へより正確に合わせました。",
+    v1103_i2: "Webタブの動画再生中のCPU使用量を減らしました。",
+    v1103_f1: "デッキの速度フェーダーのパーセントが2桁（+10.0%など）になると、フェーダーのレイアウトが少しずれる問題を修正しました。",
+    v1103_f2: "Webタブがループの終わりから先頭に戻るとき、波形が一瞬止まる問題を修正しました。",
     v1102_n1: "Intel Mac用アプリ（VJDeck-Intel.dmg）を追加しました。IntelアプリではWeb Browserは使用できません。",
     v1102_n2: "メニューバーのLayoutメニューから、ウィンドウ配置とすべてのMIDI・OSC・キーボードマッピングに名前を付けて保存・読み込みできます。読み込むと開いていたデッキは閉じ、保存時の番号のまま空のデッキが開きます。",
     v1102_n3: "macOS 27以降では、デッキの曲のビートを解析して波形に拍・小節の線を描き、RATEフェーダーの上に現在の速度を反映したBPMを表示します。波形が表示されるWeb Browserの動画にも対応します。",
@@ -1196,6 +1228,12 @@ const T = {
     c9: 'プレイリスト、M3Uインポート/エクスポート',
   },
   en: {
+    v1103_n1: "Hovering a deck's BPM shows /2 and ×2 buttons that halve or double the analyzed tempo.",
+    v1103_n2: "Settings → Output → Display Timing → Offset fine-tunes display timing (−100 to +100 ms, default 0).",
+    v1103_i1: "All outputs now line up more precisely with the moment frames actually appear on screen.",
+    v1103_i2: "Lower CPU usage while a web tab video plays.",
+    v1103_f1: "Fixed the deck rate fader layout shifting slightly when the percentage reached two digits (such as +10.0%).",
+    v1103_f2: "Fixed the waveform briefly stopping when a web tab looped from its end back to the start.",
     v1102_n1: "Added an app for Intel Macs (VJDeck-Intel.dmg). The Web Browser is not available in the Intel app.",
     v1102_n2: "The Layout menu in the menu bar saves and loads named layouts of your window arrangement and all MIDI, OSC, and keyboard mappings. Loading one closes the open decks and opens empty decks with the numbers they had when saved.",
     v1102_n3: "On macOS 27 or later, decks analyze a track's beats, draw beat and bar lines on the waveform, and show the BPM at the current speed above the RATE fader. Web Browser videos that show a waveform are supported too.",
