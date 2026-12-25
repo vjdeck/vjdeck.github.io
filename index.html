@@ -377,14 +377,23 @@
 
       <div class="show-row" id="master">
         <div class="show-text">
-          <h3>Master Output</h3>
+          <h3>Master Output &middot; Layers</h3>
           <p data-i18n="mo_p"></p>
-          <div class="spec-line">Cut &middot; Crossfade &middot; Addition &middot; Wipe &middot; Layers &middot; Fullscreen / Syphon</div>
+          <div class="spec-line">Cut &middot; Crossfade &middot; Addition &middot; Wipe &middot; 11 Blend Modes &middot; Fullscreen / Syphon</div>
         </div>
-        <div class="show-img"><img src="images/master-output.png" alt="Master Output"></div>
+        <div class="show-img"><img src="images/master-output.png" alt="Master Output and Layers"></div>
       </div>
 
-      <div class="show-row flip" id="browser">
+      <div class="show-row flip" id="effects">
+        <div class="show-text">
+          <h3>Effects</h3>
+          <p data-i18n="fxd_p"></p>
+          <div class="spec-line">30 Effects &middot; Chains &amp; Presets &middot; Beat / Sound Automation &middot; Title / Clock / Countdown</div>
+        </div>
+        <div class="show-img"><img src="images/effects.png" alt="Effects"></div>
+      </div>
+
+      <div class="show-row" id="browser">
         <div class="show-text">
           <h3>Web Browser</h3>
           <p data-i18n="wb_p"></p>
@@ -394,31 +403,31 @@
         <div class="show-img"><img src="images/web-browser.png" alt="Web Browser"></div>
       </div>
 
-      <div class="show-row" id="waveform">
+      <div class="show-row flip" id="waveform">
         <div class="show-text">
-          <h3>Waveform</h3>
+          <h3>Waveform &middot; Audio Sync</h3>
           <p data-i18n="wf_p"></p>
-          <div class="spec-line">Bass / Mid / High &middot; Scratch &middot; Cue Markers &middot; 8 Hot Cues &middot; Speed Nudge</div>
+          <div class="spec-line">Bass / Mid / High &middot; Beat Grid (macOS 27+) &middot; 8 Hot Cues &middot; Scratch / Nudge &middot; ShazamKit</div>
         </div>
-        <div class="show-img"><img src="images/waveform.png" alt="Waveform"></div>
+        <div class="show-img"><img src="images/waveform.png" alt="Waveform, hot cues, Audio Sync and BPM Clock"></div>
       </div>
 
-      <div class="show-row flip" id="sync">
+      <div class="show-row" id="cue-list">
         <div class="show-text">
-          <h3>Audio Sync</h3>
-          <p data-i18n="sy_p"></p>
-          <div class="spec-line">ShazamKit Custom Catalog &middot; Auto Re-sync &middot; Latency Offset</div>
+          <h3>Timecode &middot; Cue List</h3>
+          <p data-i18n="cl_p"></p>
+          <div class="spec-line">Generated / Time of Day &middot; 24 &ndash; 60 fps &middot; Armed / Go &middot; CSV</div>
         </div>
-        <div class="show-img"><img src="images/sync.png" alt="Audio Sync"></div>
+        <div class="show-img"><img src="images/cue-list.png" alt="Timecode and Cue List"></div>
       </div>
 
-      <div class="show-row" id="midi">
+      <div class="show-row flip" id="midi">
         <div class="show-text">
-          <h3>MIDI &middot; OSC</h3>
+          <h3>MIDI &middot; OSC &middot; Dashboard</h3>
           <p data-i18n="mi_p"></p>
-          <div class="spec-line">CoreMIDI &middot; Note &amp; CC &middot; OSC (UDP) &middot; Keyboard &middot; Dashboard</div>
+          <div class="spec-line">CoreMIDI &middot; Note &amp; CC &middot; OSC (UDP) &middot; Keyboard &middot; Multi-link Controls</div>
         </div>
-        <div class="show-img"><img src="images/midi.png" alt="MIDI and OSC mapping"></div>
+        <div class="show-img"><img src="images/dashboard.png" alt="Dashboard profiles, one in mapping mode"></div>
       </div>
 
     </div>
@@ -501,12 +510,13 @@ const T = {
     cue_p: '타임코드나 현재 시각의 정해진 시간에 덱, Master Output, 레이어, 이펙트를 자동으로 실행합니다. 큐 리스트는 CSV로 내보내고 가져올 수 있습니다.',
     dash_h: 'Dashboard',
     dash_p: '노브, 페이더, 버튼을 원하는 자리에 놓아 나만의 조작 창을 만듭니다. 컨트롤 하나로 여러 덱과 Master를 함께 움직일 수 있습니다.',
-    mo_p: 'A/B 크로스페이더로 두 덱을 전환하며 Cut, Crossfade, Addition, Wipe 모드를 선택할 수 있습니다. Layers를 켜면 덱과 미니덱을 레이어로 겹쳐 출력하고, Master 전체에 이펙트를 걸 수도 있습니다. 화면비가 다른 영상도 자동으로 맞춰 주며, 프로젝터나 LED 월에 연결된 외부 디스플레이에 전체화면으로 출력하거나 Master Syphon 서버로 내보냅니다.',
+    mo_p: 'A/B 크로스페이더로 두 덱을 Cut, Crossfade, Addition, Wipe 중 원하는 방식으로 전환합니다. Layers를 켜면 덱과 미니덱을 레이어로 겹쳐 레이어마다 불투명도와 블렌드 모드를 정하고, 폴더로 묶어 한 번에 조절할 수 있습니다. 화면비가 다른 영상도 자동으로 맞춰 주며, 완성된 화면은 외부 디스플레이에 전체화면으로 띄우거나 Master Syphon 서버로 내보냅니다.',
+    fxd_p: '덱, 미니덱, Master마다 여러 이펙트를 원하는 순서로 이어 겁니다. 이펙트마다 적용량과 블렌드 모드를 조절하고, 파라미터가 박자나 소리에 맞춰 저절로 움직이게 할 수 있습니다. 타이틀, 시계, 카운트다운, 웹페이지를 화면 위에 띄우는 이펙트도 있으며, 만든 조합은 프리셋으로 저장해 언제든 불러옵니다.',
     wb_p: 'YouTube, Twitch, Vimeo의 영상이나 Shadertoy 같은 WebGL 비주얼라이저를 다운로드 없이 덱에 연결합니다. 내장 Chromium이 그린 GPU 텍스처를 IOSurface로 복사 없이 넘겨받아 원본 해상도로 표시하며, 덱마다 다른 탭을 연결해 재생·CUE·루프·속도·핫큐로 조작할 수 있습니다.',
     wb_more: '자세히 보기 →',
-    wf_p: '주파수 대역별 컬러 파형으로 곡의 구성을 확인하면서 드래그로 실시간 탐색하고, 정지 상태에서는 스크래치할 수 있습니다. 우클릭으로 파일별 큐 마커를 관리하고, 재생 중 파형 양쪽을 홀드해 속도를 일시적으로 조절(넛지)하며 수동으로 타이밍을 맞출 수 있습니다.',
-    sy_p: '덱의 Sync 버튼을 누르면 마이크로 수음한 라이브 음악과 영상의 오디오를 ShazamKit으로 대조해 재생 위치와 속도를 맞춥니다. DJ가 곡 구간을 건너뛰거나 템포를 바꿔도 추적하며, 지연이 느껴질 때는 Latency 오프셋을 조절할 수 있습니다.',
-    mi_p: '매핑 모드를 켜고 화면의 버튼이나 페이더를 선택한 뒤 하드웨어 컨트롤러를 조작하면 바로 할당됩니다. TouchOSC 같은 OSC 앱과 키보드도 같은 방식으로 매핑할 수 있으며, 덱과 Master Output은 물론 이펙트, Cue List, Dashboard까지 지원합니다.',
+    wf_p: '주파수 대역별 컬러 파형으로 곡의 구성을 보면서 드래그로 탐색하고, 핫큐 8개로 원하는 장면에 바로 이동합니다. macOS 27 이상에서는 영상의 BPM과 박자선도 표시합니다. 덱의 Sync 버튼을 누르면 마이크로 수음한 음악과 영상의 오디오를 ShazamKit으로 대조해 재생 위치와 속도를 맞추며, DJ가 곡 구간을 건너뛰거나 템포를 바꿔도 따라갑니다.',
+    cl_p: '정해진 시간에 할 일을 큐 리스트에 적어 두면 타임코드에 맞춰 차례로 실행합니다. 영상 재생, 레이어 표시, 이펙트 프리셋 전환, Master 끄기를 미리 짜 두고, 다음 큐까지 남은 시간을 보며 진행합니다. 타임코드 대신 현재 시각을 기준으로 삼을 수도 있고, Go 버튼으로 직접 실행할 수도 있습니다.',
+    mi_p: '매핑 모드를 켜고 화면의 버튼이나 페이더를 선택한 뒤 MIDI 컨트롤러를 조작하면 바로 할당됩니다. TouchOSC 같은 OSC 앱과 키보드도 같은 방식으로 매핑합니다. Dashboard에서는 자주 쓰는 조작만 노브, 페이더, 버튼으로 모아 나만의 창을 만들고, 공연마다 프로필을 나눠 쓸 수 있습니다.',
     stack_h: '구현 기술',
     stack_p: 'macOS 네이티브 환경에 맞춰 AppKit·SwiftUI와 Metal 기반으로 구현했습니다.',
   },
@@ -561,12 +571,13 @@ const T = {
     cue_p: 'タイムコードや現在時刻の決めた時間に、デッキ、Master Output、レイヤー、エフェクトを自動で実行します。キューリストはCSVで書き出し・読み込みできます。',
     dash_h: 'Dashboard',
     dash_p: 'ノブ、フェーダー、ボタンを好きな場所に置いて、自分だけの操作ウィンドウを作れます。1つのコントロールで複数のデッキとMasterを同時に動かせます。',
-    mo_p: 'A/Bクロスフェーダーで2つのデッキを切り替え、Cut・Crossfade・Addition・Wipeの各モードを選べます。Layersをオンにするとデッキやミニデッキをレイヤーとして重ねて出力でき、Master全体にエフェクトをかけることもできます。アスペクト比が異なる映像も自動で調整され、プロジェクターやLEDウォールに接続した外部ディスプレイへのフルスクリーン出力やMaster Syphonサーバーへの出力に対応します。',
+    mo_p: 'A/Bクロスフェーダーで2つのデッキを切り替え、Cut・Crossfade・Addition・Wipeの各モードを選べます。Layersをオンにするとデッキやミニデッキをレイヤーとして重ね、レイヤーごとに不透明度とブレンドモードを設定したり、フォルダにまとめて一括で調整したりできます。アスペクト比が異なる映像も自動で調整され、できあがった映像は外部ディスプレイへのフルスクリーン出力やMaster Syphonサーバーで送り出せます。',
+    fxd_p: 'デッキ、ミニデッキ、Masterごとに、複数のエフェクトを好きな順番でつなげてかけられます。エフェクトごとに適用量とブレンドモードを調整でき、パラメーターをビートや音に合わせて自動で動かすこともできます。タイトル、時計、カウントダウン、Webページを映像の上に表示するエフェクトもあり、作った組み合わせはプリセットとして保存していつでも呼び出せます。',
     wb_p: 'YouTube、Twitch、Vimeoの映像やShadertoyなどのWebGLビジュアライザーを、ダウンロードせずにデッキへ接続します。内蔵Chromiumが描いたGPUテクスチャをIOSurfaceでコピーなしに受け取って元の解像度で表示し、デッキごとに別のタブを繋いで再生・CUE・ループ・速度・ホットキューで操作できます。',
     wb_more: '詳しく見る →',
-    wf_p: '周波数帯域別のカラー波形で曲の構成を確認しながらドラッグでリアルタイムシークでき、停止中はスクラッチ操作が可能です。右クリックでファイルごとのキューマーカーを管理でき、再生中に波形の左右をホールドすると一時的に速度を変えて手動でタイミングを合わせられます。',
-    sy_p: 'デッキのSyncボタンを押すと、マイクで拾ったライブ音楽と映像の音声をShazamKitで照合し、再生位置と速度を合わせます。DJがセクションを飛ばしたりテンポを変えたりしても追従し、ずれがある場合はLatencyオフセットで補正できます。',
-    mi_p: 'マッピングモードをオンにして画面上のボタンやフェーダーを選び、コントローラーを操作するだけで割り当てられます。TouchOSCなどのOSCアプリやキーボードも同じ手順で設定でき、デッキやMaster Outputはもちろん、エフェクト、Cue List、Dashboardにも対応します。',
+    wf_p: '周波数帯域別のカラー波形で曲の構成を見ながらドラッグでシークし、8つのホットキューで狙った場面へすぐに移動できます。macOS 27以降では映像のBPMと拍の線も表示します。デッキのSyncボタンを押すと、マイクで拾った音楽と映像の音声をShazamKitで照合して再生位置と速度を合わせ、DJがセクションを飛ばしたりテンポを変えたりしても追従します。',
+    cl_p: '決まった時間に行う操作をキューリストに並べておくと、タイムコードに合わせて順番に実行します。映像の再生、レイヤーの表示、エフェクトプリセットの切り替え、Masterのオフをあらかじめ組んでおき、次のキューまでの残り時間を見ながら進行できます。タイムコードの代わりに現在時刻を基準にしたり、Goボタンで手動実行したりすることもできます。',
+    mi_p: 'マッピングモードをオンにして画面上のボタンやフェーダーを選び、MIDIコントローラーを操作するだけで割り当てられます。TouchOSCなどのOSCアプリやキーボードも同じ手順で設定できます。Dashboardでは、よく使う操作だけをノブ、フェーダー、ボタンとして集めた自分専用のウィンドウを作り、公演ごとにプロファイルを分けて使えます。',
     stack_h: '技術構成',
     stack_p: 'macOSネイティブ向けにAppKit・SwiftUIとMetalをベースに構築しています。',
   },
@@ -621,12 +632,13 @@ const T = {
     cue_p: 'Run decks, Master Output, layers, and effects automatically at set times on a timecode or the time of day. Export and import cue lists as CSV.',
     dash_h: 'Dashboard',
     dash_p: 'Build your own control window by placing knobs, faders, and buttons where you want them. One control can drive several decks and the Master together.',
-    mo_p: 'Switch between two decks with an A/B crossfader in Cut, Crossfade, Addition, or Wipe mode. Turn on Layers to stack decks and mini decks, and add effects to the whole Master. Mismatched aspect ratios are scaled automatically, and the mix outputs fullscreen to an external display or through the Master Syphon server.',
+    mo_p: 'Switch between two decks with an A/B crossfader in Cut, Crossfade, Addition, or Wipe mode. Turn on Layers to stack decks and mini decks, each with its own opacity and blend mode, and group them in folders to adjust them together. Mismatched aspect ratios are scaled automatically, and the mix outputs fullscreen to an external display or through the Master Syphon server.',
+    fxd_p: 'Chain effects in any order on each deck, mini deck, and the Master. Set the amount and blend mode of each effect, and let its parameters move with the beat or the sound. Some effects put a title, clock, countdown, or web page over the picture, and any chain can be saved as a preset to recall later.',
     wb_p: 'Connect videos from YouTube, Twitch, and Vimeo, or WebGL visualizers such as Shadertoy, straight to a deck without downloading. VJDeck reads Chromium\'s GPU texture via IOSurface with zero copy at source resolution, with independent tabs per deck and full deck transport controls.',
     wb_more: 'Learn more →',
-    wf_p: 'Read track structure through frequency-colored waveforms, drag to seek live, or scratch while paused. Right-click to manage per-file cue markers, and hold either side of the waveform during playback to nudge speed for manual timing alignment.',
-    sy_p: 'Press Sync to match microphone audio against the video\'s audio track using ShazamKit, aligning both position and playback rate. It tracks tempo changes and section jumps automatically, with an adjustable latency offset.',
-    mi_p: 'Enable mapping mode, click any control on screen, and move a knob or press a pad to bind it. OSC apps like TouchOSC and keyboard shortcuts follow the same workflow, from decks and Master Output to effects, the Cue List, and the Dashboard.',
+    wf_p: 'Read the track through a frequency-colored waveform, drag to seek, and jump to any scene with 8 hot cues. On macOS 27 or later, the deck also shows the BPM and beat lines. Press Sync to match the music your microphone hears against the video\'s audio with ShazamKit: the deck aligns its position and rate, and keeps following when the DJ jumps to another section or changes the tempo.',
+    cl_p: 'List what should happen and when, and the Cue List runs it in time with the timecode. Plan clips, layers, effect presets, and the final blackout ahead of the show, and watch the time left until the next cue. Cues can follow the time of day instead of a timecode, or run by hand with Go.',
+    mi_p: 'Enable mapping mode, click any control on screen, and move a knob or press a pad to bind it. OSC apps like TouchOSC and keyboard shortcuts work the same way. In the Dashboard, gather the controls you use most as knobs, faders, and buttons in a window of your own, with a separate profile for each show.',
     stack_h: 'Built with',
     stack_p: 'Built natively for macOS with AppKit, SwiftUI and Metal.',
   }
