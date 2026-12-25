@@ -8,7 +8,7 @@
 
   <!-- Open Graph -->
   <meta property="og:title" content="VJDeck">
-  <meta property="og:description" content="Open-source live video deck for macOS. Play local media and browser tabs, sync to live music, and output over Syphon or fullscreen.">
+  <meta property="og:description" content="Open-source live video deck for macOS. Play local media and browser tabs, sync to live music, mix with effects and layers, and output over Syphon or fullscreen.">
   <meta property="og:image" content="https://vjdeck.github.io/images/hero.png">
   <meta property="og:url" content="https://vjdeck.github.io/">
   <meta property="og:type" content="website">
@@ -16,7 +16,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="VJDeck">
-  <meta name="twitter:description" content="Open-source live video deck for macOS. Play local media and browser tabs, sync to live music, and output over Syphon or fullscreen.">
+  <meta name="twitter:description" content="Open-source live video deck for macOS. Play local media and browser tabs, sync to live music, mix with effects and layers, and output over Syphon or fullscreen.">
   <meta name="twitter:image" content="https://vjdeck.github.io/images/hero.png">
 
   <link rel="icon" type="image/png" href="images/icon.png">
@@ -186,11 +186,17 @@
       gap: 28px 32px;
       margin-top: 32px;
     }
+    .feat-group {
+      font-size: 15px;
+      font-weight: 600;
+      margin-top: 44px;
+    }
+    .feat-group + .feat-list { margin-top: 16px; }
     .feat-item {
       border-top: 1px solid var(--border);
       padding-top: 18px;
     }
-    .feat-item h3 {
+    .feat-item h4 {
       font-size: 14px;
       font-weight: 600;
       margin-bottom: 6px;
@@ -336,18 +342,33 @@
 
   <section class="section" id="features">
     <h2 data-i18n="feat_h"></h2>
+    <h3 class="feat-group" data-i18n="fg1_h"></h3>
     <div class="feat-list">
-      <div class="feat-item"><h3 data-i18n="f1_h"></h3><p data-i18n="f1_p"></p></div>
-      <div class="feat-item"><h3 data-i18n="f2_h"></h3><p data-i18n="f2_p"></p></div>
-      <div class="feat-item"><h3 data-i18n="f3_h"></h3><p data-i18n="f3_p"></p></div>
-      <div class="feat-item"><h3 data-i18n="f4_h"></h3><p data-i18n="f4_p"></p></div>
-      <div class="feat-item"><h3 data-i18n="f5_h"></h3><p data-i18n="f5_p"></p></div>
-      <div class="feat-item"><h3 data-i18n="f6_h"></h3><p data-i18n="f6_p"></p></div>
-      <div class="feat-item"><h3 data-i18n="f7_h"></h3><p data-i18n="f7_p"></p></div>
-      <div class="feat-item"><h3 data-i18n="f8_h"></h3><p data-i18n="f8_p"></p></div>
-      <div class="feat-item"><h3 data-i18n="f9_h"></h3><p data-i18n="f9_p"></p></div>
-      <div class="feat-item"><h3 data-i18n="f10_h"></h3><p data-i18n="f10_p"></p></div>
-      <div class="feat-item"><h3 data-i18n="f11_h"></h3><p data-i18n="f11_p"></p></div>
+      <div class="feat-item"><h4 data-i18n="f1_h"></h4><p data-i18n="f1_p"></p></div>
+      <div class="feat-item"><h4 data-i18n="f2_h"></h4><p data-i18n="f2_p"></p></div>
+      <div class="feat-item"><h4 data-i18n="f10_h"></h4><p data-i18n="f10_p"></p></div>
+      <div class="feat-item"><h4 data-i18n="f5_h"></h4><p data-i18n="f5_p"></p></div>
+      <div class="feat-item"><h4 data-i18n="f6_h"></h4><p data-i18n="f6_p"></p></div>
+      <div class="feat-item"><h4 data-i18n="f9_h"></h4><p data-i18n="f9_p"></p></div>
+    </div>
+    <h3 class="feat-group" data-i18n="fg2_h"></h3>
+    <div class="feat-list">
+      <div class="feat-item"><h4 data-i18n="f3_h"></h4><p data-i18n="f3_p"></p></div>
+      <div class="feat-item"><h4 data-i18n="layers_h"></h4><p data-i18n="layers_p"></p></div>
+      <div class="feat-item"><h4 data-i18n="fx_h"></h4><p data-i18n="fx_p"></p></div>
+    </div>
+    <h3 class="feat-group" data-i18n="fg3_h"></h3>
+    <div class="feat-list">
+      <div class="feat-item"><h4 data-i18n="f4_h"></h4><p data-i18n="f4_p"></p></div>
+      <div class="feat-item"><h4 data-i18n="bpm_h"></h4><p data-i18n="bpm_p"></p></div>
+      <div class="feat-item"><h4 data-i18n="cue_h"></h4><p data-i18n="cue_p"></p></div>
+    </div>
+    <h3 class="feat-group" data-i18n="fg4_h"></h3>
+    <div class="feat-list">
+      <div class="feat-item"><h4 data-i18n="f7_h"></h4><p data-i18n="f7_p"></p></div>
+      <div class="feat-item"><h4 data-i18n="dash_h"></h4><p data-i18n="dash_p"></p></div>
+      <div class="feat-item"><h4 data-i18n="f8_h"></h4><p data-i18n="f8_p"></p></div>
+      <div class="feat-item"><h4 data-i18n="f11_h"></h4><p data-i18n="f11_p"></p></div>
     </div>
   </section>
 
@@ -358,7 +379,7 @@
         <div class="show-text">
           <h3>Master Output</h3>
           <p data-i18n="mo_p"></p>
-          <div class="spec-line">Cut &middot; Crossfade &middot; Addition &middot; Wipe &middot; Fullscreen / Syphon</div>
+          <div class="spec-line">Cut &middot; Crossfade &middot; Addition &middot; Wipe &middot; Layers &middot; Fullscreen / Syphon</div>
         </div>
         <div class="show-img"><img src="images/master-output.png" alt="Master Output"></div>
       </div>
@@ -395,7 +416,7 @@
         <div class="show-text">
           <h3>MIDI &middot; OSC</h3>
           <p data-i18n="mi_p"></p>
-          <div class="spec-line">CoreMIDI &middot; Note &amp; CC &middot; OSC (UDP) &middot; Keyboard &middot; Per-deck &amp; Master</div>
+          <div class="spec-line">CoreMIDI &middot; Note &amp; CC &middot; OSC (UDP) &middot; Keyboard &middot; Dashboard</div>
         </div>
         <div class="show-img"><img src="images/midi.png" alt="MIDI and OSC mapping"></div>
       </div>
@@ -431,25 +452,25 @@
 const T = {
   ko: {
     hero_h1: '라이브 현장을 위한<br>macOS 비디오 덱',
-    hero_desc: '로컬 영상·이미지·PDF부터 브라우저 탭까지 덱에 올려 재생하고, 음악에 맞춰 동기화하거나 Syphon·전체화면으로 출력하는 오픈소스 macOS 앱입니다.',
+    hero_desc: '영상·이미지·PDF와 브라우저 내 영상을 여러 덱에서 재생하고, 원한다면 이펙트와 레이어로 합성해 Syphon이나 전체화면으로 출력하는 오픈소스 macOS 앱입니다. 마이크로 듣는 음악에 영상을 자동으로 맞출 수도 있습니다.',
     download_latest: '최신 버전 다운로드',
     github_btn: 'GitHub',
     release_info: 'v2.0.1 · Apple Silicon · Intel · macOS 15.4 이상 · 오픈소스 (LGPL-2.1)',
-    download_intel: '인텔 Mac은 <a href="https://github.com/vjdeck/app/releases/latest/download/VJDeck-Intel.dmg" class="inline-link">인텔용 DMG</a>를 받으세요. 인텔 앱에서는 Web Browser를 쓸 수 없습니다.',
+    download_intel: '인텔 Mac은 <a href="https://github.com/vjdeck/app/releases/latest/download/VJDeck-Intel.dmg" class="inline-link">인텔용 DMG</a>를 받으세요. 인텔 앱에서는 Web Browser와 Browser Source 이펙트를 쓸 수 없습니다.',
     search_tip: '별도 파일 검색 유틸리티가 필요하다면 <a href="search.html" class="inline-link">FastFind</a>와 함께 사용할 수 있습니다.',
-    what_h: '재생, 동기화, 출력에 집중한 비디오 덱',
-    what_p: '복잡한 이펙트 체인이나 레이어 합성 기능은 넣지 않았습니다. 여러 덱에서 영상을 재생하고 음악에 맞춰 위치와 속도를 조절한 뒤, 필요한 경로로 내보내는 데 집중했습니다.',
-    phil1_h: 'Syphon으로 외부 앱과 연결',
-    phil1_p: '각 덱이 독립된 Syphon 서버로 화면을 내보냅니다. 합성과 이펙트는 VDMX, TouchDesigner, Resolume, OBS 같은 외부 앱에서 처리할 수 있고, 반대로 외부 Syphon 화면을 덱 입력으로 받을 수도 있습니다.',
-    phil2_h: 'Master Output으로 단독 출력',
-    phil2_p: '별도 소프트웨어 없이 바로 출력할 때는 Master Output을 사용합니다. A/B 크로스페이더로 두 덱을 섞고, 외부 디스플레이나 프로젝터에 전체화면으로 내보냅니다.',
+    what_h: '재생부터 합성, 출력까지 한 앱에서',
+    what_p: '여러 덱의 영상을 음악에 맞춰 재생하고, 이펙트와 레이어로 화면을 만들어 내보내는 일을 모두 VJDeck에서 할 수 있습니다. 이미 쓰는 VJ 앱이 있다면 그 앱에 영상을 보내는 덱으로만 써도 됩니다.',
+    phil1_h: 'VJDeck만으로 완성',
+    phil1_p: 'A/B 크로스페이더로 두 덱을 섞거나 Layers로 여러 덱을 겹치고, 덱과 Master에 이펙트를 겁니다. 완성된 화면은 Master Output에서 외부 디스플레이나 프로젝터에 전체화면으로 내보냅니다.',
+    phil2_h: 'Syphon으로 외부 앱과 연결',
+    phil2_p: '각 덱이 독립된 Syphon 서버로 화면을 내보내므로 VDMX, TouchDesigner, Resolume, OBS 같은 앱에서 이어서 작업할 수 있습니다. 반대로 외부 Syphon 화면을 덱 입력으로 받을 수도 있습니다.',
     feat_h: '주요 기능',
     f1_h: '멀티덱',
     f1_p: '최대 4개의 독립 비디오 덱. 각 덱마다 별도의 창, 재생 컨트롤, Syphon 서버를 제공합니다.',
     f2_h: 'Web Browser',
     f2_p: '내장 Chromium 탭의 영상이나 WebGL 캔버스를 다운로드 없이 GPU 텍스처로 덱에 바로 연결합니다.',
     f3_h: 'Master Output',
-    f3_p: 'A/B 크로스페이더로 두 덱을 믹싱합니다. Cut, Crossfade, Addition, Wipe 전환과 전체화면·Syphon 출력을 지원합니다.',
+    f3_p: 'A/B 크로스페이더로 두 덱을 믹싱합니다. Cut, Crossfade, Addition, Wipe 전환과 박자에 맞춘 페이드, 전체화면·Syphon 출력을 지원합니다.',
     f4_h: '오디오 싱크',
     f4_p: '마이크로 수음한 음악과 영상 오디오를 ShazamKit으로 대조해 재생 위치와 속도를 자동으로 맞춥니다.',
     f5_h: '웨이브폼 & 핫큐',
@@ -457,45 +478,59 @@ const T = {
     f6_h: '재생 범위',
     f6_p: '오버뷰 바의 [ ] 브래킷으로 시작·종료 지점을 지정합니다. 루프, 핫큐, Auto Sync도 범위 안에서 동작합니다.',
     f7_h: 'MIDI · OSC · 키보드',
-    f7_p: 'MIDI 컨트롤러, TouchOSC 같은 OSC 앱, 키보드를 덱·플레이리스트·Master Output·브라우저에 매핑합니다.',
+    f7_p: 'MIDI 컨트롤러, TouchOSC 같은 OSC 앱, 키보드를 덱, Master Output, 이펙트, 브라우저 등 앱 전체의 조작에 매핑합니다.',
     f8_h: 'Syphon 입출력',
-    f8_p: '덱별·Master Syphon 출력뿐 아니라 외부 앱의 Syphon 서버를 덱 입력으로 불러올 수 있습니다.',
+    f8_p: '덱별·Master Syphon 출력뿐 아니라 외부 앱의 Syphon 서버를 덱 입력으로 불러올 수 있습니다. 배경은 투명과 검정 중에서 고릅니다.',
     f9_h: '플레이리스트 & FastFind',
     f9_p: '그룹별 영상 정리, M3U 가져오기/내보내기, 대용량 폴더용 내장 <a href="search.html" class="inline-link">FastFind</a> 검색을 제공합니다.',
     f10_h: '폭넓은 미디어 지원',
     f10_p: 'MP4·MKV·WebM·AVI 영상(FFmpeg + VideoToolbox), 정지 이미지, PDF, 온라인 단일 영상 URL을 덱에서 바로 엽니다.',
     f11_h: '오디오 라우팅 & Master Tempo',
     f11_p: '덱마다 오디오 출력 장치를 개별 지정하고, 속도 변경 시 피치를 유지하는 Master Tempo를 제공합니다.',
-    mo_p: 'A/B 크로스페이더로 두 덱을 전환하며 Cut, Crossfade, Addition, Wipe 모드를 선택할 수 있습니다. 화면비가 다른 영상도 자동으로 맞춰 주며, 프로젝터나 LED 월에 연결된 외부 디스플레이에 전체화면으로 출력하거나 Master Syphon 서버로 내보냅니다.',
+    fg1_h: '재생',
+    fg2_h: '합성과 이펙트',
+    fg3_h: '음악과 타이밍',
+    fg4_h: '조작과 연결',
+    layers_h: 'Layers & 미니덱',
+    layers_p: '덱을 레이어로 겹쳐 출력합니다. 레이어마다 불투명도와 블렌드 모드 11종을 설정하고, 영상 레이어 전용 미니덱을 8개까지 더할 수 있습니다.',
+    fx_h: '이펙트 30종',
+    fx_p: '덱, 미니덱, Master에 여러 이펙트를 이어서 적용합니다. 박자나 소리에 맞춰 자동으로 움직이고, 만든 조합은 프리셋으로 저장합니다.',
+    bpm_h: 'BPM Clock',
+    bpm_p: '재생 중인 덱의 BPM(macOS 27 이상)이나 Tap을 따르는 앱 공용 박자입니다. 이펙트와 전환을 박이나 마디에 맞춰 실행하고, MIDI Clock으로 다른 앱에도 보냅니다.',
+    cue_h: 'Timecode & Cue List',
+    cue_p: '타임코드나 현재 시각의 정해진 시간에 덱, Master Output, 레이어, 이펙트를 자동으로 실행합니다. 큐 리스트는 CSV로 내보내고 가져올 수 있습니다.',
+    dash_h: 'Dashboard',
+    dash_p: '노브, 페이더, 버튼을 원하는 자리에 놓아 나만의 조작 창을 만듭니다. 컨트롤 하나로 여러 덱과 Master를 함께 움직일 수 있습니다.',
+    mo_p: 'A/B 크로스페이더로 두 덱을 전환하며 Cut, Crossfade, Addition, Wipe 모드를 선택할 수 있습니다. Layers를 켜면 덱과 미니덱을 레이어로 겹쳐 출력하고, Master 전체에 이펙트를 걸 수도 있습니다. 화면비가 다른 영상도 자동으로 맞춰 주며, 프로젝터나 LED 월에 연결된 외부 디스플레이에 전체화면으로 출력하거나 Master Syphon 서버로 내보냅니다.',
     wb_p: 'YouTube, Twitch, Vimeo의 영상이나 Shadertoy 같은 WebGL 비주얼라이저를 다운로드 없이 덱에 연결합니다. 내장 Chromium이 그린 GPU 텍스처를 IOSurface로 복사 없이 넘겨받아 원본 해상도로 표시하며, 덱마다 다른 탭을 연결해 재생·CUE·루프·속도·핫큐로 조작할 수 있습니다.',
     wb_more: '자세히 보기 →',
     wf_p: '주파수 대역별 컬러 파형으로 곡의 구성을 확인하면서 드래그로 실시간 탐색하고, 정지 상태에서는 스크래치할 수 있습니다. 우클릭으로 파일별 큐 마커를 관리하고, 재생 중 파형 양쪽을 홀드해 속도를 일시적으로 조절(넛지)하며 수동으로 타이밍을 맞출 수 있습니다.',
     sy_p: '덱의 Sync 버튼을 누르면 마이크로 수음한 라이브 음악과 영상의 오디오를 ShazamKit으로 대조해 재생 위치와 속도를 맞춥니다. DJ가 곡 구간을 건너뛰거나 템포를 바꿔도 추적하며, 지연이 느껴질 때는 Latency 오프셋을 조절할 수 있습니다.',
-    mi_p: '매핑 모드를 켜고 화면의 버튼이나 페이더를 선택한 뒤 하드웨어 컨트롤러를 조작하면 바로 할당됩니다. TouchOSC 같은 OSC 앱과 키보드도 같은 방식으로 매핑할 수 있으며, 각 덱과 플레이리스트, Master Output, Web Browser까지 지원합니다.',
+    mi_p: '매핑 모드를 켜고 화면의 버튼이나 페이더를 선택한 뒤 하드웨어 컨트롤러를 조작하면 바로 할당됩니다. TouchOSC 같은 OSC 앱과 키보드도 같은 방식으로 매핑할 수 있으며, 덱과 Master Output은 물론 이펙트, Cue List, Dashboard까지 지원합니다.',
     stack_h: '구현 기술',
     stack_p: 'macOS 네이티브 환경에 맞춰 AppKit·SwiftUI와 Metal 기반으로 구현했습니다.',
   },
   ja: {
     hero_h1: 'ライブ現場のための<br>macOSビデオデッキ',
-    hero_desc: 'ローカル動画・画像・PDFからブラウザのタブまでデッキに載せて再生し、音楽への同期やSyphon・フルスクリーン出力まで行えるオープンソースのmacOSアプリです。',
+    hero_desc: '動画・画像・PDFやブラウザ内の動画を複数のデッキで再生し、必要に応じてエフェクトとレイヤーで合成して、Syphonやフルスクリーンで出力するオープンソースのmacOSアプリです。マイクで拾った音楽に映像を自動で合わせることもできます。',
     download_latest: '最新版をダウンロード',
     github_btn: 'GitHub',
     release_info: 'v2.0.1 · Apple Silicon · Intel · macOS 15.4以降 · オープンソース (LGPL-2.1)',
-    download_intel: 'Intel Macは<a href="https://github.com/vjdeck/app/releases/latest/download/VJDeck-Intel.dmg" class="inline-link">Intel版DMG</a>をダウンロードしてください。Intel版ではWeb Browserは使用できません。',
+    download_intel: 'Intel Macは<a href="https://github.com/vjdeck/app/releases/latest/download/VJDeck-Intel.dmg" class="inline-link">Intel版DMG</a>をダウンロードしてください。Intel版ではWeb BrowserとBrowser Sourceエフェクトは使用できません。',
     search_tip: '単体のファイル検索ツールが必要な場合は、<a href="search.html" class="inline-link">FastFind</a>と組み合わせて使えます。',
-    what_h: '再生・同期・出力に絞ったビデオデッキ',
-    what_p: '複雑なエフェクトチェーンやレイヤー合成機能は省き、複数デッキでの再生、音楽に合わせた位置・速度調整、そして出力に絞っています。',
-    phil1_h: 'Syphonで外部アプリへ接続',
-    phil1_p: '各デッキが独立したSyphonサーバーとして映像を出力します。合成やエフェクトはVDMX、TouchDesigner、Resolume、OBSなどの外部アプリで処理でき、外部のSyphon映像をデッキ入力として受け取ることもできます。',
-    phil2_h: 'Master Outputで単独出力',
-    phil2_p: '外部ソフトウェアを使わずにそのまま出力する場合はMaster Outputを使います。A/Bクロスフェーダーで2つのデッキをミックスし、外部ディスプレイやプロジェクターへフルスクリーン出力します。',
+    what_h: '再生から合成、出力まで1つのアプリで',
+    what_p: '複数デッキの映像を音楽に合わせて再生し、エフェクトとレイヤーで画面を作って出力するまで、すべてVJDeckで行えます。すでに使っているVJアプリがあれば、そのアプリへ映像を送るデッキとしてだけ使うこともできます。',
+    phil1_h: 'VJDeckだけで完結',
+    phil1_p: 'A/Bクロスフェーダーで2つのデッキをミックスしたり、Layersで複数のデッキを重ねたりして、デッキやMasterにエフェクトをかけられます。できあがった映像は、Master Outputから外部ディスプレイやプロジェクターへフルスクリーンで出力します。',
+    phil2_h: 'Syphonで外部アプリへ接続',
+    phil2_p: '各デッキが独立したSyphonサーバーとして映像を出力するので、VDMX、TouchDesigner、Resolume、OBSなどのアプリで続けて作業できます。逆に、外部のSyphon映像をデッキ入力として受け取ることもできます。',
     feat_h: '主な機能',
     f1_h: 'マルチデッキ',
     f1_p: '最大4つの独立ビデオデッキ。それぞれ別ウィンドウ、再生コントロール、Syphonサーバーを備えています。',
     f2_h: 'Web Browser',
     f2_p: '内蔵Chromiumタブの動画やWebGLキャンバスを、ダウンロードせずにGPUテクスチャで直接デッキへ接続します。',
     f3_h: 'Master Output',
-    f3_p: 'A/Bクロスフェーダーで2つのデッキをミックス。Cut、Crossfade、Addition、Wipeとフルスクリーン・Syphon出力に対応します。',
+    f3_p: 'A/Bクロスフェーダーで2つのデッキをミックス。Cut、Crossfade、Addition、Wipeの切り替え、拍に合わせたフェード、フルスクリーン・Syphon出力に対応します。',
     f4_h: 'オーディオ同期',
     f4_p: 'マイクで拾った音楽と映像の音声をShazamKitで照合し、再生位置と速度を自動で合わせます。',
     f5_h: 'ウェーブフォーム & ホットキュー',
@@ -503,45 +538,59 @@ const T = {
     f6_h: '再生範囲',
     f6_p: 'オーバービューバーの [ ] ブラケットで開始・終了位置を指定します。ループ、ホットキュー、Auto Syncも範囲内で動作します。',
     f7_h: 'MIDI · OSC · キーボード',
-    f7_p: 'MIDIコントローラー、TouchOSCなどのOSCアプリ、キーボードをデッキ・プレイリスト・Master Output・ブラウザへ割り当てられます。',
+    f7_p: 'MIDIコントローラー、TouchOSCなどのOSCアプリ、キーボードを、デッキ、Master Output、エフェクト、ブラウザなどアプリ全体の操作へ割り当てられます。',
     f8_h: 'Syphon入出力',
-    f8_p: 'デッキ別・MasterのSyphon出力に加え、外部アプリのSyphonサーバーをデッキ入力として取り込めます。',
+    f8_p: 'デッキ別・MasterのSyphon出力に加え、外部アプリのSyphonサーバーをデッキ入力として取り込めます。背景は透明と黒から選べます。',
     f9_h: 'プレイリスト & FastFind',
     f9_p: 'グループ別の整理、M3Uインポート/エクスポート、大量ファイル向けの内蔵<a href="search.html" class="inline-link">FastFind</a>検索を備えています。',
     f10_h: '幅広いメディア対応',
     f10_p: 'MP4・MKV・WebM・AVI動画（FFmpeg + VideoToolbox）、静止画、PDF、オンライン単体動画URLをデッキで直接開けます。',
     f11_h: '音声出力 & Master Tempo',
     f11_p: 'デッキごとに音声出力デバイスを個別指定でき、速度を変えてもピッチを保つMaster Tempoに対応します。',
-    mo_p: 'A/Bクロスフェーダーで2つのデッキを切り替え、Cut・Crossfade・Addition・Wipeの各モードを選べます。アスペクト比が異なる映像も自動で調整され、プロジェクターやLEDウォールに接続した外部ディスプレイへのフルスクリーン出力やMaster Syphonサーバーへの出力に対応します。',
+    fg1_h: '再生',
+    fg2_h: '合成とエフェクト',
+    fg3_h: '音楽とタイミング',
+    fg4_h: '操作と接続',
+    layers_h: 'Layers & ミニデッキ',
+    layers_p: 'デッキをレイヤーとして重ねて出力します。レイヤーごとに不透明度と11種類のブレンドモードを設定でき、動画レイヤー専用のミニデッキを8つまで追加できます。',
+    fx_h: '30種類のエフェクト',
+    fx_p: 'デッキ、ミニデッキ、Masterに複数のエフェクトをつなげて適用します。拍や音に合わせて自動で動かし、作った組み合わせはプリセットとして保存できます。',
+    bpm_h: 'BPM Clock',
+    bpm_p: '再生中のデッキのBPM（macOS 27以降）やTapに追従する、アプリ共通の拍です。エフェクトや切り替えを拍や小節に合わせて実行し、MIDI Clockで他のアプリにも送ります。',
+    cue_h: 'Timecode & Cue List',
+    cue_p: 'タイムコードや現在時刻の決めた時間に、デッキ、Master Output、レイヤー、エフェクトを自動で実行します。キューリストはCSVで書き出し・読み込みできます。',
+    dash_h: 'Dashboard',
+    dash_p: 'ノブ、フェーダー、ボタンを好きな場所に置いて、自分だけの操作ウィンドウを作れます。1つのコントロールで複数のデッキとMasterを同時に動かせます。',
+    mo_p: 'A/Bクロスフェーダーで2つのデッキを切り替え、Cut・Crossfade・Addition・Wipeの各モードを選べます。Layersをオンにするとデッキやミニデッキをレイヤーとして重ねて出力でき、Master全体にエフェクトをかけることもできます。アスペクト比が異なる映像も自動で調整され、プロジェクターやLEDウォールに接続した外部ディスプレイへのフルスクリーン出力やMaster Syphonサーバーへの出力に対応します。',
     wb_p: 'YouTube、Twitch、Vimeoの映像やShadertoyなどのWebGLビジュアライザーを、ダウンロードせずにデッキへ接続します。内蔵Chromiumが描いたGPUテクスチャをIOSurfaceでコピーなしに受け取って元の解像度で表示し、デッキごとに別のタブを繋いで再生・CUE・ループ・速度・ホットキューで操作できます。',
     wb_more: '詳しく見る →',
     wf_p: '周波数帯域別のカラー波形で曲の構成を確認しながらドラッグでリアルタイムシークでき、停止中はスクラッチ操作が可能です。右クリックでファイルごとのキューマーカーを管理でき、再生中に波形の左右をホールドすると一時的に速度を変えて手動でタイミングを合わせられます。',
     sy_p: 'デッキのSyncボタンを押すと、マイクで拾ったライブ音楽と映像の音声をShazamKitで照合し、再生位置と速度を合わせます。DJがセクションを飛ばしたりテンポを変えたりしても追従し、ずれがある場合はLatencyオフセットで補正できます。',
-    mi_p: 'マッピングモードをオンにして画面上のボタンやフェーダーを選び、コントローラーを操作するだけで割り当てられます。TouchOSCなどのOSCアプリやキーボードも同じ手順で設定でき、各デッキ、プレイリスト、Master Output、Web Browserに対応します。',
+    mi_p: 'マッピングモードをオンにして画面上のボタンやフェーダーを選び、コントローラーを操作するだけで割り当てられます。TouchOSCなどのOSCアプリやキーボードも同じ手順で設定でき、デッキやMaster Outputはもちろん、エフェクト、Cue List、Dashboardにも対応します。',
     stack_h: '技術構成',
     stack_p: 'macOSネイティブ向けにAppKit・SwiftUIとMetalをベースに構築しています。',
   },
   en: {
     hero_h1: 'Live video deck<br>for macOS',
-    hero_desc: 'An open-source macOS app to play local media and browser tabs on independent decks, sync playback to live music, and output over Syphon or fullscreen.',
+    hero_desc: 'An open-source macOS app that plays images, PDFs, and videos, including those in the built-in browser, on multiple decks. Combine them with effects and layers if you want, then output over Syphon or fullscreen. It can also sync video to the music your microphone hears.',
     download_latest: 'Download for macOS',
     github_btn: 'GitHub',
     release_info: 'v2.0.1 · Apple Silicon · Intel · macOS 15.4+ · Open Source (LGPL-2.1)',
-    download_intel: 'On an Intel Mac, get the <a href="https://github.com/vjdeck/app/releases/latest/download/VJDeck-Intel.dmg" class="inline-link">Intel DMG</a>. The Web Browser is not available in the Intel app.',
+    download_intel: 'On an Intel Mac, get the <a href="https://github.com/vjdeck/app/releases/latest/download/VJDeck-Intel.dmg" class="inline-link">Intel DMG</a>. The Web Browser and the Browser Source effect are not available in the Intel app.',
     search_tip: 'If you want a standalone file search utility, VJDeck also integrates with <a href="search.html" class="inline-link">FastFind</a>.',
-    what_h: 'A video deck focused on playback, sync, and output',
-    what_p: 'VJDeck leaves out heavy effect chains and layer compositing. It focuses on playing media across independent decks, matching playback to live music, and sending clean output.',
-    phil1_h: 'Route to external apps via Syphon',
-    phil1_p: 'Each deck publishes its own Syphon server for compositing in VDMX, TouchDesigner, Resolume, or OBS. You can also bring external Syphon servers directly into a deck as an input.',
-    phil2_h: 'Output directly with Master Output',
-    phil2_p: 'When you don\'t need an external compositor, Master Output mixes two decks with an A/B crossfader and outputs fullscreen to a projector or LED wall.',
+    what_h: 'Playback, compositing, and output in one app',
+    what_p: 'Play video in time with the music on several decks, build the picture with effects and layers, and send it out, all inside VJDeck. If you already have a VJ app, you can use VJDeck just as the decks that feed it.',
+    phil1_h: 'Run the whole show in VJDeck',
+    phil1_p: 'Mix two decks with the A/B crossfader or stack several with Layers, and add effects to decks and the Master. Master Output then sends the result fullscreen to an external display or projector.',
+    phil2_h: 'Connect other apps via Syphon',
+    phil2_p: 'Each deck publishes its own Syphon server, so you can carry on in VDMX, TouchDesigner, Resolume, or OBS. You can also bring external Syphon servers into a deck as an input.',
     feat_h: 'Features',
     f1_h: 'Multi-deck',
     f1_p: 'Up to 4 independent decks, each with its own window, playback controls, and Syphon server.',
     f2_h: 'Web Browser',
     f2_p: 'Connect &lt;video&gt; or WebGL canvas tabs from the built-in Chromium browser to a deck via zero-copy GPU textures.',
     f3_h: 'Master Output',
-    f3_p: 'Mix two decks with an A/B crossfader using Cut, Crossfade, Addition, or Wipe, with fullscreen and Syphon output.',
+    f3_p: 'Mix two decks with an A/B crossfader using Cut, Crossfade, Addition, or Wipe, with beat-timed fades and fullscreen and Syphon output.',
     f4_h: 'Audio Sync',
     f4_p: 'Matches live microphone audio against the video\'s audio track with ShazamKit to align playback position and speed.',
     f5_h: 'Waveform & Hot Cues',
@@ -549,21 +598,35 @@ const T = {
     f6_h: 'Playback Range',
     f6_p: 'Set start and end points with [ ] brackets on the overview bar. Loops, hot cues, and Auto Sync stay within the range.',
     f7_h: 'MIDI · OSC · Keyboard',
-    f7_p: 'Map MIDI controllers, OSC apps like TouchOSC, and keyboard shortcuts across decks, playlists, Master Output, and the browser.',
+    f7_p: 'Map MIDI controllers, OSC apps like TouchOSC, and keyboard shortcuts to controls across the app, including decks, Master Output, effects, and the browser.',
     f8_h: 'Syphon I/O',
-    f8_p: 'Publish per-deck and Master Syphon outputs, or bring any external Syphon server directly into a deck.',
+    f8_p: 'Publish per-deck and Master Syphon outputs with a transparent or black background, or bring any external Syphon server directly into a deck.',
     f9_h: 'Playlists & FastFind',
     f9_p: 'Organize clips into groups, import/export M3U playlists, and search large folders with built-in <a href="search.html" class="inline-link">FastFind</a>.',
     f10_h: 'Broad Media Support',
     f10_p: 'Open MP4, MKV, WebM, and AVI videos (FFmpeg + VideoToolbox), still images, PDFs, and single-video HTTPS URLs.',
     f11_h: 'Audio Routing & Master Tempo',
     f11_p: 'Choose an audio output device per deck, with Master Tempo to preserve pitch when adjusting playback speed.',
-    mo_p: 'Switch between two decks with an A/B crossfader in Cut, Crossfade, Addition, or Wipe mode. Mismatched aspect ratios are scaled automatically, and the mix outputs fullscreen to an external display or through the Master Syphon server.',
+    fg1_h: 'Playback',
+    fg2_h: 'Compositing and effects',
+    fg3_h: 'Music and timing',
+    fg4_h: 'Control and connections',
+    layers_h: 'Layers & Mini Decks',
+    layers_p: 'Stack decks as layers, each with its own opacity and one of 11 blend modes. Add up to 8 mini decks, small decks made for video layers.',
+    fx_h: '30 Effects',
+    fx_p: 'Chain effects on decks, mini decks, and the Master. Automate them to the beat or the sound, and save your chains as presets.',
+    bpm_h: 'BPM Clock',
+    bpm_p: 'One beat for the whole app, following the playing deck\'s BPM (macOS 27 or later) or your taps. Run effects and transitions on the beat or bar, and send MIDI Clock to other apps.',
+    cue_h: 'Timecode & Cue List',
+    cue_p: 'Run decks, Master Output, layers, and effects automatically at set times on a timecode or the time of day. Export and import cue lists as CSV.',
+    dash_h: 'Dashboard',
+    dash_p: 'Build your own control window by placing knobs, faders, and buttons where you want them. One control can drive several decks and the Master together.',
+    mo_p: 'Switch between two decks with an A/B crossfader in Cut, Crossfade, Addition, or Wipe mode. Turn on Layers to stack decks and mini decks, and add effects to the whole Master. Mismatched aspect ratios are scaled automatically, and the mix outputs fullscreen to an external display or through the Master Syphon server.',
     wb_p: 'Connect videos from YouTube, Twitch, and Vimeo, or WebGL visualizers such as Shadertoy, straight to a deck without downloading. VJDeck reads Chromium\'s GPU texture via IOSurface with zero copy at source resolution, with independent tabs per deck and full deck transport controls.',
     wb_more: 'Learn more →',
     wf_p: 'Read track structure through frequency-colored waveforms, drag to seek live, or scratch while paused. Right-click to manage per-file cue markers, and hold either side of the waveform during playback to nudge speed for manual timing alignment.',
     sy_p: 'Press Sync to match microphone audio against the video\'s audio track using ShazamKit, aligning both position and playback rate. It tracks tempo changes and section jumps automatically, with an adjustable latency offset.',
-    mi_p: 'Enable mapping mode, click any control on screen, and move a knob or press a pad to bind it. OSC apps like TouchOSC and keyboard shortcuts follow the same workflow across decks, playlists, Master Output, and the Web Browser.',
+    mi_p: 'Enable mapping mode, click any control on screen, and move a knob or press a pad to bind it. OSC apps like TouchOSC and keyboard shortcuts follow the same workflow, from decks and Master Output to effects, the Cue List, and the Dashboard.',
     stack_h: 'Built with',
     stack_p: 'Built natively for macOS with AppKit, SwiftUI and Metal.',
   }
